@@ -4,5 +4,5 @@ Welcome to the Gallery wiki!
 <img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/95fefc7a-7dec-4803-96a6-2deb6b4b7edf" />
 
 # Textcraft Pro Account (Dndnrmn10)
-**Start date**: 17th Oct 2025
-**Valid until**: 17th Oct 2026
+* **Start date**: 17th Oct 2025
+* **Valid until**: 17th Oct 2026
