@@ -1,15 +1,15 @@
 
-<img width="1010" height="253" alt="image" src="https://github.com/user-attachments/assets/7fec2a70-e3b6-4ae3-a3dd-4464dac21087" />
+<img width="1010" height="253" alt="image" src="https://github.com/user-attachments/assets/7fec2a70-e3b6-4ae3-a3dd-4464dac21087?raw=true" />
 
 Welcome to the Gallery!
 # Textcraft Screenshots
 ## Free version
-<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/ed82af37-529c-4af4-afb7-b2a8d78a5c8b" /> 
-<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/27e15d42-3186-4fca-aedd-51331acc2927" />
+<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/ed82af37-529c-4af4-afb7-b2a8d78a5c8b?raw=true" /> 
+<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/27e15d42-3186-4fca-aedd-51331acc2927?raw=true" />
 
 ## Pro version
-<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/95fefc7a-7dec-4803-96a6-2deb6b4b7edf" />
-<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/01fcefbd-6ae3-4396-964c-9a67809b48d7" />
+<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/95fefc7a-7dec-4803-96a6-2deb6b4b7edf?raw=true" />
+<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/01fcefbd-6ae3-4396-964c-9a67809b48d7?raw=true" />
 
 
 # Textcraft Pro Account (Dndnrmn10)
