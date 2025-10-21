@@ -9,7 +9,7 @@ Welcome to the Gallery!
 
 ## Pro version
 <img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/95fefc7a-7dec-4803-96a6-2deb6b4b7edf" />
-<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/bfea507a-6a45-47be-9b9e-66bbc73bf008" />
+<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/01fcefbd-6ae3-4396-964c-9a67809b48d7" />
 
 
 # Textcraft Pro Account (Dndnrmn10)
