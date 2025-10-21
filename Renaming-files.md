@@ -1,0 +1,1 @@
+To rename files in your own name, you have to use a file renamer 
