@@ -14,4 +14,4 @@
 )
 * [Login button](https://static1.textcraft.net/img/login-button.png
 )
-* [All button icons](https://static1.textcraft.net/img/* [All button icons](https://static1.textcraft.net/img/images-close-button2a.png))
+* [All button icons](https://static1.textcraft.net/img/images-close-button2a.png)
