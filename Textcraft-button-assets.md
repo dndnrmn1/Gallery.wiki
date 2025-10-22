@@ -1,6 +1,7 @@
 # Assets
 [All assets](https://drive.google.com/file/d/1ZW4EMtJztZ_8RuDIaS1nGb1PzSUtNmZ1/view?usp=sharing)
 ## Free version and pro version
+* [All button icons](https://static1.textcraft.net/img/buttonicons4a.png)
 * [All button texts from the free and pro version](https://static1.textcraft.net/img/button-text3c.png
 )
 * [All long button texts from the free version](https://static1.textcraft.net/img/button-text-long2.png
