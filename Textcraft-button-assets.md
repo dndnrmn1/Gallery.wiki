@@ -1,10 +1,8 @@
 # Assets
 ## Free version and pro version
-* [All button texts from the free and pro version](
-![](https://static1.textcraft.net/img/button-text3c.png)
+* [All button texts from the free and pro version](https://static1.textcraft.net/img/button-text3c.png)
 )
-* [All long button texts from the free version](
-![](https://static1.textcraft.net/img/button-text-long2.png)
+* [All long button texts from the free version](https://static1.textcraft.net/img/button-text-long2.png)
 )
 * [Blank colored buttons](
 ![](https://static1.textcraft.net/img/extra_buttonbg4.png)
