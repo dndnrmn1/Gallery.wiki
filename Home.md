@@ -16,6 +16,6 @@ Welcome to the Gallery!
 * **Start date**: 17th Oct 2025
 * **Valid until**: 17th Oct 2026
 
-# Glitterboo full membership - day is October 25 instead of 26 because of time of UTC
+# Glitterboo full membership - day is October 25 instead of 26 because of time of ETC
 * Start date: 25th October 2025
 * Valid until: 25th October 2026
