@@ -15,3 +15,7 @@ Welcome to the Gallery!
 # Textcraft Pro Account (Dndnrmn10)
 * **Start date**: 17th Oct 2025
 * **Valid until**: 17th Oct 2026
+
+# Glitterboo full membership - day is October 25 instead of 26 because of time of UTC
+* Start date: 25th October 2025
+* Valid until: 25th October 2026
