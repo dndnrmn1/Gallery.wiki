@@ -16,7 +16,7 @@ Welcome to the Gallery! I have the [large video that can’t upload to GitHub](h
 Coming Soon
 
 ## Membership version
-X-Large is hidden in this version, Maybe?
+X-Large and 1080 HD is hidden in this version.
 <img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/765c395d-2664-448f-a1f7-7dfa3092df8b?raw=true" />
 <img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/9819328e-9467-4f04-9b4b-b9976dd8eac0" />
 
