@@ -1,5 +1,5 @@
 # Others
-![Glitterboo Signup5 file (accessible for full membership users)](https://static1.glitterboo.com/img/signup5.png)
+[Glitterboo Signup5 file (accessible for full membership users)](https://static1.glitterboo.com/img/signup5.png)
 # Assets
 [All assets](https://drive.google.com/file/d/1ZW4EMtJztZ_8RuDIaS1nGb1PzSUtNmZ1/view?usp=sharing)
 ## Free version and pro version
