@@ -11,7 +11,10 @@ Welcome to the Gallery! I have the [large video that can’t upload to GitHub](h
 <img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/95fefc7a-7dec-4803-96a6-2deb6b4b7edf?raw=true" />
 <img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/01fcefbd-6ae3-4396-964c-9a67809b48d7?raw=true" />
 
+# Glitterboo screenshots
+## Free version
 
+## Pro version
 # Textcraft Pro Account (Dndnrmn10)
 * **Start date**: 17th Oct 2025
 * **Valid until**: 17th Oct 2026
