@@ -13,8 +13,10 @@ Welcome to the Gallery! I have the [large video that can’t upload to GitHub](h
 
 # Glitterboo screenshots
 ## Free version
+Feel free to add stuff here
 
 ## Pro version
+
 # Textcraft Pro Account (Dndnrmn10)
 * **Start date**: 17th Oct 2025
 * **Valid until**: 17th Oct 2026
