@@ -6,8 +6,7 @@ Welcome to the Gallery! I have the [gif image](https://static1.glitterboo.com/ou
 ## Free version
 <img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/ed82af37-529c-4af4-afb7-b2a8d78a5c8b?raw=true" /> 
 <img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/27e15d42-3186-4fca-aedd-51331acc2927?raw=true" />
-<img width="540" height="405" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2594.jpeg"
-" />
+<img width="540" height="405" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2594.jpeg" />
 
 
 ## Pro version
