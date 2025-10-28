@@ -6,6 +6,8 @@ Welcome to the Gallery! I have the [gif image](https://static1.glitterboo.com/ou
 ## Free version
 <img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/ed82af37-529c-4af4-afb7-b2a8d78a5c8b?raw=true" /> 
 <img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/27e15d42-3186-4fca-aedd-51331acc2927?raw=true" />
+![image](https://github.com/user-attachments/assets/adc7d297-44e5-4510-8abb-cfe15be00f87?raw=true)
+
 
 ## Pro version
 <img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/95fefc7a-7dec-4803-96a6-2deb6b4b7edf?raw=true" />
