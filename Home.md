@@ -20,9 +20,16 @@ Coming Soon
 ## Membership version
 X-Large and 1080 HD is hidden. As of v2.1a
 <img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/765c395d-2664-448f-a1f7-7dfa3092df8b?raw=true" />
-<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/9819328e-9467-4f04-9b4b-b9976dd8eac0" />
+<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/9819328e-9467-4f04-9b4b-b9976dd8eac0?raw=true" />
 
 # TiltShiftMaker screenshots
+## Free version
+<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/f3dc6d12-6908-4364-9d1b-fef12f6f3331?raw=true" />
+
+
+## Membership version
+<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/291099c8-4699-4271-a5c6-23e075003554?raw=true" />
+
 
 # Textcraft Pro Account (Dndnrmn10)
 * **Start date**: 17th Oct 2025
