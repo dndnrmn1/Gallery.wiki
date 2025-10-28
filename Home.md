@@ -1,11 +1,10 @@
 **Note** that some files will show AccessDeniedRequest has expired, update it if you wanted.
 <img width="1010" height="253" alt="image" src="https://github.com/user-attachments/assets/7fec2a70-e3b6-4ae3-a3dd-4464dac21087?raw=true" />
-
 Welcome to the Gallery! I have the [gif image](https://static1.glitterboo.com/output/7ae9ee166b-out.gif) that i uploaded that day.
 # Textcraft Screenshots
 ## Free version
-<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/ed82af37-529c-4af4-afb7-b2a8d78a5c8b?raw=true" /> 
-<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/27e15d42-3186-4fca-aedd-51331acc2927?raw=true" />
+<img width="540" height="405" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2328.png" /> 
+<img width="540" height="405" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2594.jpeg" />
 <img width="540" height="405" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2594.jpeg" />
 
 
