@@ -4,13 +4,13 @@ Welcome to the Gallery! I have the [gif image](https://static1.glitterboo.com/ou
 # Textcraft Screenshots
 ## Free version
 <img width="540" height="405" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2328.png" /> 
-<img width="540" height="405" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2594.jpeg" />
+<img width="540" height="405" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2332.png" />
 <img width="540" height="405" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2594.jpeg" />
 
 
 ## Pro version
-<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/95fefc7a-7dec-4803-96a6-2deb6b4b7edf?raw=true" />
-<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/01fcefbd-6ae3-4396-964c-9a67809b48d7?raw=true" />
+<img width="540" height="405" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2458.png" />
+<img width="540" height="405" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2459.png" />
 
 # Glitterboo screenshots
 ## Free version
@@ -18,16 +18,17 @@ Coming Soon
 
 ## Membership version
 X-Large and 1080 HD is hidden. As of v2.1a
-<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/765c395d-2664-448f-a1f7-7dfa3092df8b?raw=true" />
-<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/9819328e-9467-4f04-9b4b-b9976dd8eac0?raw=true" />
+<img width="540" height="405" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2524.png" />
+<img width="540" height="405" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2525.png" />
 
 # TiltShiftMaker screenshots
 ## Free version
-<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/f3dc6d12-6908-4364-9d1b-fef12f6f3331?raw=true" />
+<img width="540" height="405" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2571.png" />
 
 
 ## Membership version
-<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/291099c8-4699-4271-a5c6-23e075003554?raw=true" />
+
+<img width="540" height="405" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2578.png" />
 
 
 # Textcraft Pro Account (Dndnrmn10)
