@@ -1,4 +1,5 @@
 # Some websites will show ads, but some other websites will have a purchase to remove ads and also some websites doesn’t, also some websites that are listed might not be working due to a server error or website certificate expired
+**You can combine them altogether**
 1. [Textcraft](https://textcraft.net/)
 2. [Glowtxt](https://glowtxt.com/)
 3. [Pookatoo](https://pookatoo.com/)
