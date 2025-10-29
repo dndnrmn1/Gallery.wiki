@@ -7,6 +7,8 @@
 * **Watermark:** No
 * **Rating:** 10/10
 * **Glitter Rating:** 10/10
+* **Payment:** Yes - 6/10, not bad at all
+
 # Glitterfy Graphic Maker
 ![image](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2642.gif)
 
@@ -14,5 +16,6 @@
 * **Video support:** No
 * **Effects:** 17
 * **Watermark:** Yes
-* **Rating:** 4/10
-* **Glitter Rating:** 1/10
+* **Rating:** 4/10, this is bad
+* **Glitter Rating:** 1/10, this glitter is worse at all
+* **Payment:** No - 10/10, Great!
