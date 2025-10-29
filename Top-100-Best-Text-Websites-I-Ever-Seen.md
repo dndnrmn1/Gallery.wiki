@@ -12,4 +12,5 @@
 11. [TextAnim](https://textanim.com/)
 12. [Supalogo](https://supalogo.com/)
 13. [Glitterfy](https://glitterfy.com/) - Similar to Glitterboo, use the Glitterfy Text Generator or view content
-14. [Fancytextguru](https://fancytextguru.com)
+14. [Fancytextguru](https://fancytextguru.com/)
+15. [Postermaker](https://postermaker.com/) - you can use your made text images
