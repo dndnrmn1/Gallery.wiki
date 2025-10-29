@@ -24,3 +24,4 @@
 23. [Picture to People Glow Text Generator](https://www.picturetopeople.org/text_generator/glow-text-generators.html) - You can try other text generators by the same site
 24. [Lipsum generator](https://www.lipsum.com/)
 25. [Lorenipsum.io](https://loremipsum.io/)
+26. [Bacon Ipsum](https://baconipsum.com/)
