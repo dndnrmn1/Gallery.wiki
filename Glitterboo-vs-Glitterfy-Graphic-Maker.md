@@ -17,5 +17,5 @@
 * **Effects:** 17
 * **Watermark:** Yes
 * **Rating:** 4/10, this is bad
-* **Glitter Rating:** 1/10, this glitter is worse at all
+* **Glitter Rating:** 1/10, this glitter is a bit worse at all the glitter covers the entire image
 * **Payment:** No - 10/10, Great!
