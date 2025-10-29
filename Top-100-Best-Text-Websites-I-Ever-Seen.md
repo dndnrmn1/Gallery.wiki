@@ -22,3 +22,4 @@
 21. [Picture to People Glitter Text Generator](https://www.picturetopeople.org/text_generator/others/3d/glitter/glitter-text-generator.html) - You can try other text generators by the same site
 22. [Unnamed glitter text generator made by wh0 in GitHub](https://wh0.github.io/glitter/)
 23. [Picture to People Glow Text Generator](https://www.picturetopeople.org/text_generator/glow-text-generators.html) - You can try other text generators by the same site
+24. [Lipsum generator](https://www.lipsum.com/)
