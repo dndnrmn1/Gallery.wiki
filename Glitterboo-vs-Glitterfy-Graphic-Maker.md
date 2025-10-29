@@ -14,5 +14,5 @@
 * **Video support:** No
 * **Effects:** 17
 * **Watermark:** Yes
-* **Rating:** 2/10
-* **Glitter Rating:** 5/10
+* **Rating:** 4/10
+* **Glitter Rating:** 1/10
