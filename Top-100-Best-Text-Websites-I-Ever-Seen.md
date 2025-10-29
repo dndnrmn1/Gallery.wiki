@@ -6,7 +6,7 @@
 5. [Cool Text](https://cooltext.com/)
 6. [Mega Cool Text](https://megacooltext.com/)
 7. [Cool Fancy Text Generator](https://coolsymbol.com/cool-fancy-text-generator.html)
-8. [Glitter text generator!](https://www.gigaglitters.com/)
+8. [Giga Glitters](https://www.gigaglitters.com/)
 9. [Glitterboo](https://glitterboo.com/) - Can be used for glitter text n/a text writing with pencil
 10. [glittertextonline.com](https://glittertextonline.com/)
 11. [TextAnim](https://textanim.com/)
