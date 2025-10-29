@@ -5,7 +5,8 @@
 * **Video support:**
 * **Effects:**
 * **Watermark:**
-
+* **Rating:**
+* **Glitter Rating:**
 # Glitterfy Graphic Maker
 ![image](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2642.gif)
 
@@ -13,3 +14,5 @@
 * **Video support:**
 * **Effects:**
 * **Watermark:**
+* **Rating:**
+* **Glitter Rating:**
