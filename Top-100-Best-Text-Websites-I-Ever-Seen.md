@@ -20,4 +20,4 @@
 19. [Picasion](https://picasion.com/glitter-maker/)
 20. [Websets by Lynn Glitter Text Generator](https://websetsbylynn.neocities.org/glitter-text-generator/) - Add additional doll of your choice if you wanted to
 21. [Picture to People Glitter Text Generator](https://www.picturetopeople.org/text_generator/others/3d/glitter/glitter-text-generator.html) - You can try other text generators by the same site
-22. [Untitled glitter text generator made by wh0 in GitHub](https://wh0.github.io/glitter/)
+22. [Unnamed glitter text generator made by wh0 in GitHub](https://wh0.github.io/glitter/)
