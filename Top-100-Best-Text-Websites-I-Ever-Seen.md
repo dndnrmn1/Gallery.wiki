@@ -4,3 +4,7 @@
 3. [Pookatoo](https://pookatoo.com/)
 4. [Glitterboo](https://glitterboo.com/)
 5. [TiltShiftMaker](https://tiltshiftmaker.com)
+6. [Pixel Speech Bubble](https://pixelspeechbubble.com/)
+7. [Cool Text](https://cooltext.com/)
+8. [Mega Cool Text](https://megacooltext.com/)
+9. [Cool Fancy Text Generator](https://coolsymbol.com/cool-fancy-text-generator.html)
