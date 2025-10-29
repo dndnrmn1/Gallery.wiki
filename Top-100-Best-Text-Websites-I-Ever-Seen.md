@@ -10,3 +10,4 @@
 9. [Glitterboo](https://glitterboo.com/) - Can be used for glitter text n/a text writing with pencil
 10. [glittertextonline.com](https://glittertextonline.com/)
 11. [TextAnim](https://textanim.com/)
+12. [Supalogo](https://supalogo.com/)
