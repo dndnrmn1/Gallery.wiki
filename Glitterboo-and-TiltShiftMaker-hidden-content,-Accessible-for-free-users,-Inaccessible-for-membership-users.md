@@ -7,3 +7,5 @@
 * [hd-videos.php](https://glitterboo.com/hd-videos.php)
 # TiltShiftMaker
 * [top-signup3a-tsm.jpg](https://static1.tiltshiftmaker.com/img/top-signup3a-tsm.jpg)
+* [signup-examples2a.jpg](https://static1.tiltshiftmaker.com/img/signup-examples2a.jpg)
+* [year-membership1-tsm3.jpg](https://static1.tiltshiftmaker.com/img/year-membership1-tsm3.jpg)
