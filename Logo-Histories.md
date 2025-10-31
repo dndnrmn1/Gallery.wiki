@@ -26,4 +26,4 @@
 ![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/2025_10_31_0gr_Kleki.png)
 
 ## 2011-present
-![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/TiltShiftMaker logo.png)
+![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/TiltShiftMaker_logo.png)
