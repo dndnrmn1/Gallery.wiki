@@ -8,3 +8,7 @@
 
 ### 201?-present (secondary) 
 ![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2658.png)
+
+# Glowtxt Logo History
+## 201?-present
+![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/glowtxtcom.gif)
