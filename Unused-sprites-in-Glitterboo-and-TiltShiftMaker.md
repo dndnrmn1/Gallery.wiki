@@ -11,4 +11,4 @@
 ## Bokeh-icons.jpg
 ![alt](https://static1.tiltshiftmaker.com/img/bokeh-icons.jpg)
 
-**Default, Hexagon alt, Pentagon alt and Square alt, Heart, Star, Paw print and Question mark** exists unavailable in the this spritesheet, currently unused in TiltShiftMaker but used for when the effects are not loaded yet
+**Default, Hexagon alt, Pentagon alt and Square alt, Heart, Star, Paw print and Question mark** exists unavailable in the this spritesheet, currently unused in TiltShiftMaker but used for when the effects are not loaded yet.
