@@ -44,5 +44,6 @@ If your animated waving text is complete, you can view the examples here.
 ### Examples
 ![bloggif_6905d8fe53c2d](https://github.com/user-attachments/assets/0dab839d-47cc-47fd-9a17-b793f5cc8584)
 ![bloggif_6905e71884265](https://github.com/user-attachments/assets/a8870d2b-ac23-457c-8c4f-bbd597339067)
+![bloggif_6905e9efda1c2](https://github.com/user-attachments/assets/2550558b-6c82-469d-b1d7-6befe1dca660)
 
 
