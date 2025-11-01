@@ -4,6 +4,6 @@
 
 ***
 
-- [x] #739
-- [ ] https://github.com/octo-org/octo-repo/issues/740
-- [ ] Add delight to the experience when all tasks are complete :tada:
+- [x] Used all pro features from Textcraft
+- [ ] Used all bokeh effects from TiltShiftMaker
+- [ ] Used all video and image sizes from Textcraft, Glitterboo, and many more
