@@ -24,6 +24,9 @@ Secondly, you need to use Bloggif to make the wave function, The effect chosen h
 ## Step three
 <img width="540" height="405" alt="IMG_2708" src="https://github.com/user-attachments/assets/7c47c899-009b-4ad7-8144-06fc056e010d" />
 
+> [!NOTE]
+> You can make it faster or slower by editing the number of rapid effect.
+
 Third, you need to follow the picture correctly or just do it by your own, click on Submit changes and then click on the Download without logo button. 
 
 ## Ta-da! Your animated waving text is complete
