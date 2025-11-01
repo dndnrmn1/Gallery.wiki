@@ -17,3 +17,4 @@
 ![image](https://github.com/user-attachments/assets/8eb83d76-048c-47e0-bfee-f5a76f1325de)
 
 * **Unloaded one:** In the unloaded one, Default, Hexagon alt, pentagon alt, square alt is falsely unavailable.
+* **Free version one:** In the free version one, All bokeh effects is not unavailable except for the rest of them.
