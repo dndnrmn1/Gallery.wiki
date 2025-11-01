@@ -1,8 +1,6 @@
 # Glitterboo
 ## Download-size-buttons7b.png
-
 <a name="buttons7b"></a>
-
 ![alt](https://static1.glitterboo.com/img/download-size-buttons7b.png)
 
 **Profile, Mini, Small and Medium** exists unavailable (top right) in the this button spritesheet but currently unused in Glitterboo.
