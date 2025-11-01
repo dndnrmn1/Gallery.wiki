@@ -15,3 +15,5 @@
 
 ### The Difference between the unloaded one and the free version one
 ![image](https://github.com/user-attachments/assets/8eb83d76-048c-47e0-bfee-f5a76f1325de)
+
+* **Unloaded one:** In the unloaded one, Default, Hexagon alt, pentagon alt, square alt is falsely unavailable.
