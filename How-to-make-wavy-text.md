@@ -10,10 +10,14 @@
 First, you need to use Textcraft with the match in the photo. This is even better for Extra and Mid sizes. Just copy the colors with an online color picker.
 
 # Step two
+
+> [!CAUTION]
+> Some parts might appear black, use [this](https://ezgif.com/remove-background) to remove black parts.
+
 <img width="540" height="405" alt="IMG_2707" src="https://github.com/user-attachments/assets/09215ea3-b5d4-45a7-8c2c-cdb78671aaaa" />
 
 Secondly, you need to use Bloggif to make the wave function, The effect chosen here is Wave, and then click in the Create my gif button.
 
 <img width="540" height="405" alt="IMG_2708" src="https://github.com/user-attachments/assets/7c47c899-009b-4ad7-8144-06fc056e010d" />
 
-Third, you need to follow the picture correctly or just do it by your own, click on Submit changes and then click on the Download without logo button.
+Third, you need to follow the picture correctly or just do it by your own, click on Submit changes and then click on the Download without logo button. 
