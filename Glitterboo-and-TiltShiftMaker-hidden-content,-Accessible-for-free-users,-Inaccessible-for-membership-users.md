@@ -4,7 +4,9 @@
 * [top-signup5.png](https://static1.glitterboo.com/img/top-signup5.png)
 * [signup5.png](https://static1.glitterboo.com/img/signup5.png)
 * [effects-collage2.jpg](https://static1.glitterboo.com/img/effects-collage2.jpg)
-* [hd-videos.php](https://glitterboo.com/hd-videos.php)
+* [member-options.png](https://static1.glitterboo.com/img/member-options.png)
+* [member-options-high.png](https://static1.glitterboo.com/img/member-options-high.png)
+
 # TiltShiftMaker
 * [top-signup3a-tsm.jpg](https://static1.tiltshiftmaker.com/img/top-signup3a-tsm.jpg)
 * [signup-examples2a.jpg](https://static1.tiltshiftmaker.com/img/signup-examples2a.jpg)
