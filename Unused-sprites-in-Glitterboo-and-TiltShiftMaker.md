@@ -3,11 +3,12 @@
 <a name="buttons7b"></a>
 ![alt](https://static1.glitterboo.com/img/download-size-buttons7b.png)
 
-**Profile, Mini, Small and Medium** exists unavailable (top right) in the this button spritesheet but currently unused in Glitterboo.
+**Profile, Mini, Small and Medium** exists unavailable (top right) in the this button spritesheet but currently unused in Glitterboo. See also: [Download-size-buttons8b.png](#buttons8b)
 ## Download-size-buttons8b.png
+<a name="buttons8b"></a>
 ![alt](https://static1.glitterboo.com/img/download-size-buttons8b.png)
 
-**120p, 240p, 320p and 360p** exists unavailable (top right) in the this button spritesheet but currently unused in Glitterboo.
+**120p, 240p, 320p and 360p** exists unavailable (top right) in the this button spritesheet but currently unused in Glitterboo. See also: [Download-size-buttons7b.png](#buttons7b)
 # TiltShiftMaker 
 ## Bokeh-icons.jpg
 ![alt](https://static1.tiltshiftmaker.com/img/bokeh-icons.jpg)
