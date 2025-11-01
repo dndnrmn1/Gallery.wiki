@@ -8,7 +8,7 @@
 <img width="540" height="405" alt="IMG_2706" src="https://github.com/user-attachments/assets/37f197cf-f113-4626-ba4e-0c5eaf9ef47f" />
 <img width="540" height="405" alt="IMG_2710" src="https://github.com/user-attachments/assets/480be986-bfeb-4c8e-a80b-2d43bed9c9bf" />
 
-First, you need to use Textcraft with the match from those photos<sup>Only one</sup> or your own. This is even better for Extra, Large and Mid sizes so you can get the perfect size. Just copy the colors with an online color picker.
+First, you need to use Textcraft with the match from those photos<sup>Only one</sup> or your own. This is even better for Extra, Large and Mid sizes so you can get the perfect size. Just copy the colors with an online color picker. Only **Extra, Large, Mid and Small** sizes are recommended.
 
 # Step two
 
