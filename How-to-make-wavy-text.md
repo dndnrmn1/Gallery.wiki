@@ -3,3 +3,8 @@
 ![bloggif_6905ce49e3fe7](https://github.com/user-attachments/assets/2f68652d-048e-47b0-8676-78215f510fb1)
 
 ***
+
+# Step one
+<img width="540" height="405" alt="IMG_2706" src="https://github.com/user-attachments/assets/37f197cf-f113-4626-ba4e-0c5eaf9ef47f" />
+
+First, you need to use Textcraft with the match in the photo. This is even better for Extra and Mid sizes.
