@@ -8,3 +8,6 @@
 <img width="540" height="405" alt="IMG_2706" src="https://github.com/user-attachments/assets/37f197cf-f113-4626-ba4e-0c5eaf9ef47f" />
 
 First, you need to use Textcraft with the match in the photo. This is even better for Extra and Mid sizes. Just copy the colors with an online color picker.
+
+# Step two
+<img width="504" height="405" alt="IMG_2707" src="https://github.com/user-attachments/assets/09215ea3-b5d4-45a7-8c2c-cdb78671aaaa" />
