@@ -18,6 +18,7 @@ First, you need to use Textcraft with the match in the photo. This is even bette
 
 Secondly, you need to use Bloggif to make the wave function, The effect chosen here is Wave, and then click in the Create my gif button.
 
+## Step three
 <img width="540" height="405" alt="IMG_2708" src="https://github.com/user-attachments/assets/7c47c899-009b-4ad7-8144-06fc056e010d" />
 
 Third, you need to follow the picture correctly or just do it by your own, click on Submit changes and then click on the Download without logo button. 
