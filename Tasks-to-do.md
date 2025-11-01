@@ -7,6 +7,6 @@
 
 ***
 
-- [x] \ Used all pro features from Textcraft
-- [ ] \ Used all bokeh effects from TiltShiftMaker
-- [ ] \ Used all video and image sizes from Textcraft, Glitterboo, and many more
+- [x] Used all pro features from Textcraft
+- [ ] Used all bokeh effects from TiltShiftMaker
+- [ ] Used all video and image sizes from Textcraft, Glitterboo, and many more
