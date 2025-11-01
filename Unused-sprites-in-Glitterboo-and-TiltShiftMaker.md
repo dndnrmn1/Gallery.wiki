@@ -6,6 +6,7 @@
 ## Download-size-buttons8b.png
 ![alt](https://static1.glitterboo.com/img/download-size-buttons8b.png)
 
+**120p, 240p, 320p and 360p** exists unavailable (top right) in the this button spritesheet but currently unused in Glitterboo.
 # TiltShiftMaker 
 ## Bokeh-icons.jpg
 ![alt](https://static1.tiltshiftmaker.com/img/bokeh-icons.jpg)
