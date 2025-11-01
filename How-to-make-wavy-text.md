@@ -25,3 +25,10 @@ Secondly, you need to use Bloggif to make the wave function, The effect chosen h
 <img width="540" height="405" alt="IMG_2708" src="https://github.com/user-attachments/assets/7c47c899-009b-4ad7-8144-06fc056e010d" />
 
 Third, you need to follow the picture correctly or just do it by your own, click on Submit changes and then click on the Download without logo button. 
+
+## Ta-da! Your animated waving text is complete
+If your animated waving text is complete, you can view the examples here.
+
+### Examples
+![bloggif_6905d8fe53c2d](https://github.com/user-attachments/assets/0dab839d-47cc-47fd-9a17-b793f5cc8584)
+
