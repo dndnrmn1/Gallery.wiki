@@ -34,4 +34,4 @@
 32. [Filp Your Text](https://www.flipyourtext.com/)
 33. [FontChanger.net](https://www.fontchanger.net/)
 34. [CoolFontsGenerator](https://www.coolfontsgenerator.com/)
-35. [Watereffect.net](https://watereffect.net/) - You can use your made text images
+35. [Watereffect.net](https://watereffect.net/) - You can use your made text images, but you need to convert the text image to a JPG file.
