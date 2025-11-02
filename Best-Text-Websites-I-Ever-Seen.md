@@ -33,3 +33,4 @@
 31. [FancyText Generator](https://fancytext.blogspot.com/)
 32. [Filp Your Text](https://www.flipyourtext.com/)
 33. [FontChanger.net](https://www.fontchanger.net/)
+34. [CoolFontsGenerator](https://www.coolfontsgenerator.com/)
