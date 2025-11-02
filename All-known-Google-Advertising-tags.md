@@ -1,0 +1,1 @@
+* #goog_fullscreen_ad = Fullscreen ad for 5 seconds and you can close it
