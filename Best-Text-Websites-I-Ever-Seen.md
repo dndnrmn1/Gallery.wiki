@@ -35,3 +35,4 @@
 33. [FontChanger.net](https://www.fontchanger.net/)
 34. [CoolFontsGenerator](https://www.coolfontsgenerator.com/)
 35. [Watereffect.net](https://watereffect.net/) - You can use your made text images, but you need to convert the text image to a JPG file. Try [this one](https://online-photo-converter.com/png-to-jpg) to do it.
+36. [Weird Text Generator](https://www.weirdtextgenerator.net/)
