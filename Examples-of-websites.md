@@ -1,0 +1,2 @@
+# Spacetypegenerator.com
+## Snap
