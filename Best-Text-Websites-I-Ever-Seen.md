@@ -49,3 +49,4 @@
 47. [LingoJam Bold Text Generator](https://lingojam.com/BoldTextGenerator)
 48. [Bloggif Animated GIF text Generator](https://www.bloggif.com/text) - same page listing in #17
 49. [LingoJam Glitch Text Generator](https://lingojam.com/GlitchTextGenerator)
+50. [Space Type Generator](https://spacetypegenerator.com/)
