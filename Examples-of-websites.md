@@ -7,3 +7,5 @@
 * [Example](https://drive.google.com/file/d/1maMlccTj28iyT5n30Tx0JJ0SVCUyeHBO/view?usp=sharing)
 ## Cascade
 ![ed9d4341-298c-5a26-e22e-fa4d4272cdbc](https://github.com/user-attachments/assets/378e64fa-16fc-4139-a4e1-6de053c7c643)
+## Pow 
+![STGpowStatic](https://github.com/user-attachments/assets/fe6af16d-d569-4c8a-831f-74859fb21957)
