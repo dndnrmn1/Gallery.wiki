@@ -44,6 +44,5 @@
 42. [Cheese Ipsum](https://www.cheeseipsum.co.uk/)
 43. [Pirate Ipsum](https://www.pirateipsum.me/)
 44. [Delorean Ipsum](https://satoristudio.net/delorean-ipsum/)
-45. [Coffee Ipsum](https://coffeeipsum.com/)
-46. [Fashion Ipsum](https://fashionipsum.com/)
-47. [Fortnite Font Generator](https://fortnitefontgenerator.com/)
+45. [Fashion Ipsum](https://fashionipsum.com/)
+46. [Fortnite Font Generator](https://fortnitefontgenerator.com/)
