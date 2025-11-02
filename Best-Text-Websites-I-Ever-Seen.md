@@ -29,3 +29,4 @@
 27. [Cupcake Ipsum](https://cupcakeipsum.com/)
 28. [TiltShiftMaker](https://tiltshiftmaker.com/) - Makes your text tiltshifted from a sign in a city
 29. [Make8bitart.com](https://make8bitart.com/)
+30. [LogoMakr](https://logomakr.com/)
