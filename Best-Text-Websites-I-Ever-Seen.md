@@ -47,3 +47,4 @@
 45. [Fashion Ipsum](https://fashionipsum.com/)
 46. [Fortnite Font Generator](https://fortnitefontgenerator.com/)
 47. [LingoJam Bold Text Generator](https://lingojam.com/BoldTextGenerator)
+48. [Bloggif Animated GIF text Generator](https://www.bloggif.com/text) - same page listing in #17
