@@ -45,3 +45,4 @@
 43. [Pirate Ipsum](https://www.pirateipsum.me/)
 44. [Delorean Ipsum](https://satoristudio.net/delorean-ipsum/)
 45. [Coffee Ipsum](https://coffeeipsum.com/)
+46. [Fashion Ipsum](https://fashionipsum.com/)
