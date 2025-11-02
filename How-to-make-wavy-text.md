@@ -19,7 +19,7 @@
 <img width="540" height="405" alt="IMG_2716" src="https://github.com/user-attachments/assets/0eeeef5f-9b29-44ce-becf-b31cd83112c3" />
 
 ## Description
-First, you need to use Textcraft or others with the match from those photos<sup>Only one, Textcraft only</sup> or your own. This is even better for Extra, Large and Mid sizes so you can get the perfect size. Just copy the colors with an online color picker. Only **Extra, Large, Mid and Small** sizes are recommended. Glitterboo or TiltShiftMaker is optional for free users, but it is recommended or optional for membership users (both). You can use Glowtxt or Pookatoo instead of Textcraft.
+First, you need to use Textcraft or others with the match from those photos<sup>Only one, Textcraft only</sup>, your own or one of my styles in Textcraft. This is even better for Extra, Large and Mid sizes so you can get the perfect size. Just copy the colors with an online color picker. Only **Extra, Large, Mid and Small** sizes are recommended. Glitterboo or TiltShiftMaker is optional for free users, but it is recommended or optional for membership users (both). You can use Glowtxt or Pookatoo instead of Textcraft.
 
 # Step two
 
