@@ -6,6 +6,7 @@
 * [effects-collage2.jpg](https://static1.glitterboo.com/img/effects-collage2.jpg)
 * [member-options.png](https://static1.glitterboo.com/img/member-options.png)
 * [member-options-high.png](https://static1.glitterboo.com/img/member-options-high.png)
+* [stay-signed-in.php](https://glitterboo.com/stay-signed-in.php)
 
 # TiltShiftMaker
 * [top-signup3a-tsm.jpg](https://static1.tiltshiftmaker.com/img/top-signup3a-tsm.jpg)
