@@ -46,3 +46,4 @@
 44. [Delorean Ipsum](https://satoristudio.net/delorean-ipsum/)
 45. [Fashion Ipsum](https://fashionipsum.com/)
 46. [Fortnite Font Generator](https://fortnitefontgenerator.com/)
+47. [LingoJam Bold Text Generator](https://lingojam.com/BoldTextGenerator)
