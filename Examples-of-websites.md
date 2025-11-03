@@ -5,6 +5,10 @@
 
 ![bloggif_690843f9984cc](https://github.com/user-attachments/assets/b930b70f-7c43-435d-95d2-ac5178aeefa5)
 
+## Animated GIF text
+### Dndnrmn10’s Gallery
+![IMG_2758](https://github.com/user-attachments/assets/7c573921-3452-4048-9807-5a2a72b67403)
+
 # Cupcakeipsum.com
 1. Cupcake ipsum dolor sit amet chocolate. Dragée I love gummies icing macaroon gummi bears I love marzipan. Sesame snaps chocolate bar sesame snaps bonbon pudding sweet. Gummi bears carrot cake carrot cake cake bonbon cheesecake. Lollipop jujubes I love bear claw ice cream pastry. Cake icing icing apple pie I love soufflé jelly-o gummi bears soufflé. Oat cake oat cake muffin toffee soufflé. Cake chupa chups danish candy canes fruitcake jelly I love marzipan. Lollipop oat cake cookie halvah donut cupcake ice cream shortbread candy. I love bear claw powder dragée powder chupa chups shortbread. Chocolate cake jelly beans I love caramels jelly macaroon cheesecake jujubes cookie. Wafer icing jelly beans lemon drops dragée pastry gummi bears carrot cake topping.
 
