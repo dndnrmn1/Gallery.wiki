@@ -29,3 +29,8 @@
 ![STGpowStatic](https://github.com/user-attachments/assets/fe6af16d-d569-4c8a-831f-74859fb21957)
 ## Crash
 ![STG_crash (Converted to gif because it doesn’t support video viewing)](https://github.com/user-attachments/assets/e3d86ceb-0caa-4cbe-9d9f-91edd5219184)
+
+# Web Glitch This
+1. [Glitching Wikipedia (uncropped)](https://drive.google.com/file/d/1kPvPDCqm3GhSeyoyFjx203ViDpwsMG5P/view?usp=sharing)
+2. [Glitching Wikipedia (cropped)](https://drive.google.com/file/d/1eBFMoLZnmmlQjA6RPe0zEY7jnLMln1aw/view?usp=sharing)
+
