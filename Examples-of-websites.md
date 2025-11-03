@@ -2,6 +2,7 @@
 ## Crush
 ### Crushed
 <img width="540" height="405" alt="IMG_2757" src="https://github.com/user-attachments/assets/0cc6596f-24fd-4303-980d-ec2343bb32df" />
+
 ![bloggif_690843f9984cc](https://github.com/user-attachments/assets/b930b70f-7c43-435d-95d2-ac5178aeefa5)
 
 # Cupcakeipsum.com
