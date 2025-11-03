@@ -12,3 +12,5 @@
 ![ed9d4341-298c-5a26-e22e-fa4d4272cdbc](https://github.com/user-attachments/assets/378e64fa-16fc-4139-a4e1-6de053c7c643)
 ## Pow 
 ![STGpowStatic](https://github.com/user-attachments/assets/fe6af16d-d569-4c8a-831f-74859fb21957)
+## Crash
+![STG_crash (Converted to gif because it doesn’t support video viewing)](https://github.com/user-attachments/assets/e3d86ceb-0caa-4cbe-9d9f-91edd5219184)
