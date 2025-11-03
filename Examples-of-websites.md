@@ -33,6 +33,8 @@
 # Web Glitch This
 ![IMG_2765](https://github.com/user-attachments/assets/36d39e4d-56a7-4331-a2a9-5e9e20e1a5b0)
 ![IMG_2766](https://github.com/user-attachments/assets/6a9200e9-44e0-44d8-a874-55aab81ec4db)
+![IMG_2767](https://github.com/user-attachments/assets/7d022019-6bae-44ac-98d6-daecfad8604c)
+
 
 ## Can’t view in GitHub
 1. [Glitching Wikipedia (uncropped)](https://www.dropbox.com/scl/fi/c5jm1ofd9pfv7hmpu0h54/ScreenRecording_11-03-2025-17-26-50_1.mp4?rlkey=r73zly5t44losen5w4ma3ytw6&st=vn6w9m0j&dl=0)
