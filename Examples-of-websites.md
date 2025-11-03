@@ -31,6 +31,10 @@
 ![STG_crash (Converted to gif because it doesn’t support video viewing)](https://github.com/user-attachments/assets/e3d86ceb-0caa-4cbe-9d9f-91edd5219184)
 
 # Web Glitch This
+![IMG_2765](https://github.com/user-attachments/assets/36d39e4d-56a7-4331-a2a9-5e9e20e1a5b0)
+![IMG_2766](https://github.com/user-attachments/assets/6a9200e9-44e0-44d8-a874-55aab81ec4db)
+
+## Can’t view in GitHub
 1. [Glitching Wikipedia (uncropped)](https://www.dropbox.com/scl/fi/c5jm1ofd9pfv7hmpu0h54/ScreenRecording_11-03-2025-17-26-50_1.mp4?rlkey=r73zly5t44losen5w4ma3ytw6&st=vn6w9m0j&dl=0)
 2. [Glitching Wikipedia (cropped)](https://www.dropbox.com/scl/fi/nsja4pf8tuyujqi2zvihf/ScreenRecording_11-03-2025-17-26-50_1.mov?rlkey=9f97iry3s0vf9snoiqfmg2d5i&st=54ucv89w&dl=0)
 
