@@ -4,4 +4,4 @@ If Textcraft added 5 more expansions, then the first one is user page expansion,
 ### Text sizes
 #### Mega-4 (It’s just Mega-2 upscaled 2 times)
 <img width="1124" height="134" alt="output-onlinepngtools" src="https://github.com/user-attachments/assets/61f71c95-1b17-432e-89ea-e7646608a153" />
-
+#### Mega-5 (It’s just Mega-1 upscaled 4 times)
