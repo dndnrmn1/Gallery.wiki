@@ -3,11 +3,11 @@ If Textcraft added 5 more expansions, then the first one is user page expansion,
 ## Early test of the 3 even more text sizes + Mega-1, Mega-2 and Mega-3 on the start
 
 ### Mega-1
-<img width="564" height="67" alt="IMG_2801" src="https://github.com/user-attachments/assets/15ab9774-ecdd-4312-8651-02385fe9c980" />
+<img width="1553" height="193" alt="IMG_2802" src="https://github.com/user-attachments/assets/ca0749ac-0180-4661-a813-e1450f3ae6b7" />
 
 #### Image Details
-* **Dimensions:** 2254x268 pixels
-* **File size:** 297 KB
+* **Dimensions:** 1553x193 pixels
+* **File size:** 153 KB
 * **Colour format:** 8-bit Paletted
 
 ### Mega-2
