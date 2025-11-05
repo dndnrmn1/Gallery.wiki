@@ -5,6 +5,7 @@ If Textcraft added 5 more expansions, then the first one is user page expansion,
 #### Mega-4 (It’s just Mega-2 upscaled 2 times)
 <img width="1124" height="134" alt="output-onlinepngtools" src="https://github.com/user-attachments/assets/61f71c95-1b17-432e-89ea-e7646608a153" />
 
+##### Image Details
 * **Dimensions:** 4496x536 pixels
 * **File size:** 2.4 MB
 * **Colour format:** approx. 24-bit Truecolour
@@ -12,6 +13,7 @@ If Textcraft added 5 more expansions, then the first one is user page expansion,
 #### Mega-5 (It’s just Mega-1 upscaled 4 times)
 <img width="1604" height="193" alt="output-onlinepngtools 2" src="https://github.com/user-attachments/assets/c4a72ab7-2983-48fd-be0e-295fd9fedd68" />
 
+##### Image Details
 * **Dimensions:** 6416x536 pixels
 * **File size:** 4.1 MB
 * **Colour format:** approx. 24-bit Truecolour
@@ -19,6 +21,7 @@ If Textcraft added 5 more expansions, then the first one is user page expansion,
 #### Mega-6 (It’s just Mega-3 upscaled 2 or 3 times)
 <img width="2218" height="264" alt="output-onlinepngtools 3" src="https://github.com/user-attachments/assets/34f92fb1-b93f-414d-9dbb-b475b28dcf4c" />
 
+##### Image Details
 * **Dimensions:** 8871x1056 pixels
 * **File size:** 9.2 MB
 * **Colour format:** approx. 24-bit Truecolour
