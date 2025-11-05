@@ -1,27 +1,26 @@
 # What if Textcraft added 5 more expansions?
 If Textcraft added 5 more expansions, then the first one is user page expansion, which is an expansion of the user page interface. If Textcraft added this expansion, the changes will be the change of the limit of text styles in columns, the limit of this will change from 5 to 10, which is the same on the popular styles page. The second one is text styles limit expansion, which is amazing to have more than 100 text styles. The change of the text styles limit expansion from 50 (free) / 100 (pro) to 100 (free) / 200 (pro), It is doubled so users can enjoy more text styles. The third one is even more text and border sizes, which users can have even more larger sizes, but only for pro users. The text sizes of the addition is Mega-4 (Larger 4x from the Extra size), Mega-5 (Larger 5x from the Extra size) and Mega-6 (Larger 6x from the Extra size), but if you select the sizes, it might take a longer waiting time like the Mega-1, Mega-2 and Mega-3 sizes has the shorter waiting time. The border sizes of the addition is 27 pixels, 34 pixels and 39 pixels. The fourth one is the addition of new 5 fonts, which users can use more fonts to create even more text styles. The new 5 fonts is, Dot Matrix, Orbitron (same font as used in Glowtxt), Press Start 2P, Pixelify Sans and Tiny5.
-## Early test of the 3 even more text sizes
-### Text sizes
-#### Mega-4 (It’s just Mega-2 upscaled 2 times)
+## Early test of the 3 even more text sizes + standard pro 
+### Mega-4 (It’s just Mega-2 upscaled 2 times)
 <img width="1124" height="134" alt="output-onlinepngtools" src="https://github.com/user-attachments/assets/61f71c95-1b17-432e-89ea-e7646608a153" />
 
-##### Image Details
+#### Image Details
 * **Dimensions:** 4496x536 pixels
 * **File size:** 2.4 MB
 * **Colour format:** approx. 24-bit Truecolour
 
-#### Mega-5 (It’s just Mega-1 upscaled 4 times)
+### Mega-5 (It’s just Mega-1 upscaled 4 times)
 <img width="1604" height="193" alt="output-onlinepngtools 2" src="https://github.com/user-attachments/assets/c4a72ab7-2983-48fd-be0e-295fd9fedd68" />
 
-##### Image Details
+#### Image Details
 * **Dimensions:** 6416x536 pixels
 * **File size:** 4.1 MB
 * **Colour format:** approx. 24-bit Truecolour
 
-#### Mega-6 (It’s just Mega-3 upscaled 2 or 3 times)
+### Mega-6 (It’s just Mega-3 upscaled 2 or 3 times)
 <img width="2218" height="264" alt="output-onlinepngtools 3" src="https://github.com/user-attachments/assets/34f92fb1-b93f-414d-9dbb-b475b28dcf4c" />
 
-##### Image Details
+#### Image Details
 * **Dimensions:** 8871x1056 pixels
 * **File size:** 9.2 MB
 * **Colour format:** approx. 24-bit Truecolour
