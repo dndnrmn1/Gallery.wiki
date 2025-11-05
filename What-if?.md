@@ -3,7 +3,7 @@ If Textcraft added 5 more expansions, then the first one is user page expansion,
 ## Early test of the 3 even more text sizes + Mega-1, Mega-2 and Mega-3 on the start
 
 ### Mega-1
-<img width="388" height="48" alt="IMG_2802" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2800.png" />
+<img width="388" height="48" alt="IMG_2802" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2802.png" />
 
 #### Image Details
 * **Dimensions:** 1553x193 pixels
