@@ -3,3 +3,5 @@ If Textcraft added 5 more expansions, then the first one is user page expansion,
 ## Beta test of the 3 even more text and border sizes
 ### Text sizes
 #### Mega-4 (It’s just Mega-2 upscaled 2 times)
+<img width="4496" height="536" alt="output-onlinepngtools" src="https://github.com/user-attachments/assets/61f71c95-1b17-432e-89ea-e7646608a153" />
+
