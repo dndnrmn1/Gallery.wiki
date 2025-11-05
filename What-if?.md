@@ -8,3 +8,5 @@ If Textcraft added 5 more expansions, then the first one is user page expansion,
 #### Mega-5 (It’s just Mega-1 upscaled 4 times)
 <img width="1604" height="193" alt="output-onlinepngtools 2" src="https://github.com/user-attachments/assets/c4a72ab7-2983-48fd-be0e-295fd9fedd68" />
 
+#### Mega-6 (It’s just Mega-3 upscaled 2 times)
+
