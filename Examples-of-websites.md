@@ -16,6 +16,14 @@
 # Cupcakeipsum.com
 1. Cupcake ipsum dolor sit amet chocolate. Dragée I love gummies icing macaroon gummi bears I love marzipan. Sesame snaps chocolate bar sesame snaps bonbon pudding sweet. Gummi bears carrot cake carrot cake cake bonbon cheesecake. Lollipop jujubes I love bear claw ice cream pastry. Cake icing icing apple pie I love soufflé jelly-o gummi bears soufflé. Oat cake oat cake muffin toffee soufflé. Cake chupa chups danish candy canes fruitcake jelly I love marzipan. Lollipop oat cake cookie halvah donut cupcake ice cream shortbread candy. I love bear claw powder dragée powder chupa chups shortbread. Chocolate cake jelly beans I love caramels jelly macaroon cheesecake jujubes cookie. Wafer icing jelly beans lemon drops dragée pastry gummi bears carrot cake topping.
 
+# Pet pet generator
+## Glitter thing pets
+### Unedited version
+<img width="112" height="112" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2795.gif" />
+
+### Edited version with Glitterboo and Ezgif
+<img width="112" height="112" alt="image" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/ezgif.com-animated-gif-maker 6.gif" />
+
 # Spacetypegenerator.com
 ## Snap
 * [Dndnrmn10’s Gallery](https://drive.google.com/file/d/1m7vQdf0bL7Y_QNr6YmAqK6DV5-O7pUbj/view?usp=sharing)
