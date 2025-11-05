@@ -2,7 +2,7 @@
 If Textcraft added 5 more expansions, then the first one is user page expansion, which is an expansion of the user page interface. If Textcraft added this expansion, the changes will be the change of the limit of text styles in columns, the limit of this will change from 5 to 10, which is the same on the popular styles page. The second one is text styles limit expansion, which is amazing to have more than 100 text styles. The change of the text styles limit expansion from 50 (free) / 100 (pro) to 100 (free) / 200 (pro), It is doubled so users can enjoy more text styles. The third one is even more text and border sizes, which users can have even more larger sizes, but only for pro users. The text sizes of the addition is Mega-4 (Larger 4x from the Extra size), Mega-5 (Larger 5x from the Extra size) and Mega-6 (Larger 6x from the Extra size), but if you select the sizes, it might take a longer waiting time like the Mega-1, Mega-2 and Mega-3 sizes has the shorter waiting time. The border sizes of the addition is 27 pixels, 34 pixels and 39 pixels. The fourth one is the addition of new 5 fonts, which users can use more fonts to create even more text styles. The new 5 fonts is, Dot Matrix, Orbitron (same font as used in Glowtxt), Press Start 2P, Pixelify Sans and Tiny5.
 ## Early test of the 3 even more text sizes + Mega-1, Mega-2 and Mega-3 on the start
 ### Mega-3 
-<img width="2957" height="352" alt="IMG_2800" src="https://github.com/user-attachments/assets/477e4d5e-7785-4fdb-8b76-9b5c60bc04c4" />
+<img width="739" height="88" alt="IMG_2800" src="https://github.com/user-attachments/assets/477e4d5e-7785-4fdb-8b76-9b5c60bc04c4" />
 
 #### Image Details
 * **Dimensions:** 2957x352 pixels
