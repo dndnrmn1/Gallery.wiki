@@ -3,7 +3,7 @@ If Textcraft added 5 more expansions, then the first one is user page expansion,
 ## Early test of the 3 even more text sizes + Mega-1, Mega-2 and Mega-3 on the start
 
 ### Mega-1
-<img width="388" height="48" alt="IMG_2802" src="https://github.com/user-attachments/assets/ca0749ac-0180-4661-a813-e1450f3ae6b7" />
+<img width="388" height="48" alt="IMG_2802" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2800.png" />
 
 #### Image Details
 * **Dimensions:** 1553x193 pixels
@@ -11,7 +11,7 @@ If Textcraft added 5 more expansions, then the first one is user page expansion,
 * **Colour format:** 8-bit Paletted
 
 ### Mega-2
-<img width="564" height="67" alt="IMG_2801" src="https://github.com/user-attachments/assets/15ab9774-ecdd-4312-8651-02385fe9c980" />
+<img width="564" height="67" alt="IMG_2801" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2801.png" />
 
 #### Image Details
 * **Dimensions:** 2254x268 pixels
@@ -19,7 +19,7 @@ If Textcraft added 5 more expansions, then the first one is user page expansion,
 * **Colour format:** 8-bit Paletted
 
 ### Mega-3 
-<img width="739" height="88" alt="IMG_2800" src="https://github.com/user-attachments/assets/477e4d5e-7785-4fdb-8b76-9b5c60bc04c4" />
+<img width="739" height="88" alt="IMG_2800" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2800.png" />
 
 #### Image Details
 * **Dimensions:** 2957x352 pixels
@@ -27,7 +27,7 @@ If Textcraft added 5 more expansions, then the first one is user page expansion,
 * **Colour format:** 8-bit Paletted
 
 ### Mega-4 (It’s just Mega-2 upscaled 2 times)
-<img width="1124" height="134" alt="output-onlinepngtools" src="https://github.com/user-attachments/assets/61f71c95-1b17-432e-89ea-e7646608a153" />
+<img width="1124" height="134" alt="output-onlinepngtools" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/output-onlinepngtools.png" />
 
 #### Image Details
 * **Dimensions:** 4496x536 pixels
@@ -35,7 +35,7 @@ If Textcraft added 5 more expansions, then the first one is user page expansion,
 * **Colour format:** approx. 24-bit Truecolour
 
 ### Mega-5 (It’s just Mega-1 upscaled 4 times)
-<img width="1604" height="193" alt="output-onlinepngtools 2" src="https://github.com/user-attachments/assets/c4a72ab7-2983-48fd-be0e-295fd9fedd68" />
+<img width="1604" height="193" alt="output-onlinepngtools 2" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/output-onlinepngtools 2.png" />
 
 #### Image Details
 * **Dimensions:** 6416x536 pixels
@@ -43,7 +43,7 @@ If Textcraft added 5 more expansions, then the first one is user page expansion,
 * **Colour format:** approx. 24-bit Truecolour
 
 ### Mega-6 (It’s just Mega-3 upscaled 2 or 3 times)
-<img width="2218" height="264" alt="output-onlinepngtools 3" src="https://github.com/user-attachments/assets/34f92fb1-b93f-414d-9dbb-b475b28dcf4c" />
+<img width="2218" height="264" alt="output-onlinepngtools 3" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/output-onlinepngtools 3.png" />
 
 #### Image Details
 * **Dimensions:** 8871x1056 pixels
