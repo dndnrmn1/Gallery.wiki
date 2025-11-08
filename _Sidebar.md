@@ -21,4 +21,4 @@
 * **Valid until**: 28th October 2026
 
 ## Favorite Things
-1. Pen selection tool in Glitterboo
+1. **Pen** (![Pen](https://glitterboo.com/pen-icon.png)) selection tool in Glitterboo
