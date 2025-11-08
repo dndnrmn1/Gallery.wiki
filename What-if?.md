@@ -52,6 +52,8 @@ If Textcraft added 5 more expansions, then the first one is user page expansion,
 ### Mega-6 (It’s just Mega-3 upscaled 2 or 3 times)
 <img width="2218" height="264" alt="output-onlinepngtools 3" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/output-onlinepngtools 3.png" />
 
+#### Example
+
 #### Image Details
 * **Dimensions:** 8871x1056 pixels
 * **File size:** 9.2 MB
