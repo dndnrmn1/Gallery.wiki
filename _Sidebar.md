@@ -6,10 +6,13 @@
 ## Status
 
 ### Textcraft Pro status
-* **Start date**: 17th Oct 2025
-* **Vaild until**: 17th Oct 2026
+#### Dndnrmn10
+* **Start date**: 17th October 2025
+* **Vaild until**: 17th October 2026
 
 ### Glitterboo membership status
 #### <img width="16" height="16" alt="Star" src="https://glitterboo.com/member-star.png" /> **Dndnrmn10**
+* **Start date**: 25th October 2025
+* **Valid until**: 25th October 2026
 
 ### TiltShiftMaker membership status
