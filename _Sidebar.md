@@ -22,4 +22,4 @@
 
 ## Favorite Things
 1. **Pen** (<img width="16" height="16" alt="Pen" src="https://glitterboo.com/pen-icon.png" />) selection tool in Glitterboo
-2. **Large brush size** (<img width="16" height="16" alt="Pen" src="https://static1.glitterboo.com/img/size-l4.png" />) in Glitterboo
+2. **Large brush size** (<img width="16" height="20" alt="Pen" src="https://static1.glitterboo.com/img/size-l4.png" />) in Glitterboo
