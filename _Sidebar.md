@@ -6,7 +6,7 @@
 ## Status
 
 ### Textcraft Pro status
-#### Dndnrmn10
+#### **Dndnrmn10**
 * **Start date**: 17th October 2025
 * **Vaild until**: 17th October 2026
 
@@ -16,3 +16,6 @@
 * **Valid until**: 25th October 2026
 
 ### TiltShiftMaker membership status
+#### **Dndnrmn10**
+* **Start date**: 27th October 2025
+* **Valid until**: 28th October 2026
