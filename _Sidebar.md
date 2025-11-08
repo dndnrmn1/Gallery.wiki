@@ -21,6 +21,8 @@
 * **Valid until**: 28th October 2026
 
 ## Favorite Things
+![174b3434c4-img_2856-1521x751 2](https://github.com/user-attachments/assets/af395414-9944-4321-96fc-dab9b771f7a0)
+
 1. **Pen** (<img width="16" height="16" alt="Pen" src="https://glitterboo.com/pen-icon.png" />) selection tool in Glitterboo
 2. **Large brush size** (<img width="16" height="20" alt="Pen" src="https://static1.glitterboo.com/img/size-l4.png" />) in Glitterboo
 3. **Mega-1, Mega-2 and Mega-3 sizes** and **12, 17, 23 pix border sizes** in Textcraft
