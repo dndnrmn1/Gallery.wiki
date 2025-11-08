@@ -26,8 +26,10 @@
 3. **Mega-1, Mega-2 and Mega-3 sizes** and **12, 17, 23 pix border sizes** in Textcraft
 4. **White Rabbit** font in Textcraft
 5. **Adjust border size along with text size** slider in Textcraft
-6. **Image details box** in Textcraft
+6. **Image details box** in Textcraft and TiltShiftMaker
 7. **No ads** in Textcraft, Glitterboo and TiltShiftMaker
 8. **Mega Text Going Down, one of my styles** in Textcraft
 9. **All effects** in Glitterboo
-10. **Bokeh effects #18 sparkle #28 star, #29 star outline, #30 soft star, #36 balloon, #40 fish, #43 star crescent, #47 dollar, #51 coffee and #54 at symbol** in TiltShiftMaker
+10. **Bokeh effects #01 default, #16 semi-gauss #18 sparkle, #28 star, #29 star outline, #30 soft star, #36 balloon, #40 fish, #43 star crescent, #47 dollar, #51 coffee and #54 at symbol** in TiltShiftMaker
+11. **All effects** in Glitterboo
+12. **Soundtracks** to videos in Glitterboo (my favorite music is cool music)
