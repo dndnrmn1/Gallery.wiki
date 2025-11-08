@@ -54,6 +54,10 @@ If Textcraft added 5 more expansions, then the first one is user page expansion,
 
 #### Example
 
+<img width="664" height="412" alt="IMG_2853" src="https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/upscalemedia-transformed.png" />
+
+This is the Mega-6 size example with the 34 pixels border size.
+
 #### Image Details
 * **Dimensions:** 8871x1056 pixels
 * **File size:** 9.2 MB
