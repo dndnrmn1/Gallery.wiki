@@ -30,4 +30,4 @@
 7. **No ads** in Textcraft, Glitterboo and TiltShiftMaker
 8. **Mega Text Going Down, one of my styles** in Textcraft
 9. **All effects** in Glitterboo
-10. **Bokeh effects #36 balloon, #40 fish, #43 star crescent, #47 dollar, #51 coffee and #54 at symbol** in TiltShiftMaker
+10. **Bokeh effects #18 sparkle #28 star, #29 star outline, #30 soft star, #36 balloon, #40 fish, #43 star crescent, #47 dollar, #51 coffee and #54 at symbol** in TiltShiftMaker
