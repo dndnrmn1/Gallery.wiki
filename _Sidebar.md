@@ -10,6 +10,6 @@
 * **Vaild until**: 17th Oct 2026
 
 ### Glitterboo membership status
-#### ![Star](https://glitterboo.com/member-star.png) **Dndnrmn10**
+#### <img width="32" height="32" alt="Star" src="https://glitterboo.com/member-star.png" /> **Dndnrmn10**
 
 ### TiltShiftMaker membership status
