@@ -1,2 +1,5 @@
-# Visit me on…
+# Sidebar
+## Visit me on…
 * [Textcraft](https://textcraft.net/Dndnrmn10)
+
+## 
