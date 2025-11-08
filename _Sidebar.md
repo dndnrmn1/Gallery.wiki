@@ -19,3 +19,6 @@
 #### **Dndnrmn10**
 * **Start date**: 27th October 2025
 * **Valid until**: 28th October 2026
+
+## Favorite Things
+1. Pen selection tool in Glitterboo
