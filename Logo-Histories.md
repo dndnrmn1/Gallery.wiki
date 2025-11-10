@@ -21,6 +21,13 @@
 ## 2010-present
 ![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2681.png)
 
+### Variants
+#### Alternate logo
+![IMG_2912 png](https://github.com/user-attachments/assets/c264c952-787e-49c7-93a3-e1452d111363)
+
+This logo has been used by some videos of Glitterboo Video.
+##### Animated version
+
 # TiltShiftMaker Logo History
 ## 2008 - 2010
 ![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/2025_10_31_0gr_Kleki.png)
