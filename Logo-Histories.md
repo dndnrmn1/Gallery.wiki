@@ -9,6 +9,8 @@
 ### 2016-present (secondary) 
 ![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2658.png)
 
+This logo appears in the front page for Textcraft Pro users.
+
 # Glowtxt Logo History
 ## 2008-present
 ![Test](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/glowtxtcom.gif)
