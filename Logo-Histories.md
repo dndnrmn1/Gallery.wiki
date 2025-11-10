@@ -22,8 +22,10 @@
 ![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2681.png)
 
 # TiltShiftMaker Logo History
-## Mid-2000s - 2011
+## 2009 - 2010
 ![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/2025_10_31_0gr_Kleki.png)
 
-## 2011-present
+This logo was used for a short time.
+
+## 2010-present
 ![Test](https://raw.githubusercontent.com/dndnrmn1/Gallery/367fa7006063012d3f4976e9027058a0398fe53e/TiltShiftMaker%20logo.png)
