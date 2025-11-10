@@ -14,14 +14,15 @@
 14. Little helper
 15. Lokum
 16. Lost tales
-17. Moderno
-18. Pink candy
-19. Purple!
-20. Rhizome 
-21. Sapphire heart
-22. Seasons greetings 
-23. Starshine
-24. Sterling
-25. Tiptoe
-26. Typeface
-27. Valentine
+17. Magic dust
+18. Moderno
+19. Pink candy
+20. Purple!
+21. Rhizome 
+22. Sapphire heart
+23. Seasons greetings 
+24. Starshine
+25. Sterling
+26. Tiptoe
+27. Typeface
+28. Valentine
