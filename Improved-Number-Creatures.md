@@ -36,7 +36,9 @@
 
 # Inproved design
 <img width="1024" height="768" alt="2025_11_10_11c_Kleki" src="https://github.com/user-attachments/assets/3fd28701-3246-49a1-880b-1fa6ed3443e0" />
+
 ![2025_11_10_11c_Kleki-1024x768](https://github.com/user-attachments/assets/8a18f476-2d8c-45f2-8e1f-3aa77e6e45c7)
+
 ![IMG_2925-1024x768](https://github.com/user-attachments/assets/779d3928-a0d4-43ed-b7af-9b3e3e0b71ee)
 
 
