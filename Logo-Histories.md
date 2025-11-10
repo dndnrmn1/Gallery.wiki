@@ -25,7 +25,7 @@
 #### Alternate logo
 ![IMG_2912 png](https://github.com/user-attachments/assets/c264c952-787e-49c7-93a3-e1452d111363)
 
-This logo has been used by some videos of Glitterboo Video.
+This logo has been used by some videos of Glitterboo Video and it’s was used in the websites of Glowtxt and Pookatoo.
 ##### Animated version
 
 # TiltShiftMaker Logo History
