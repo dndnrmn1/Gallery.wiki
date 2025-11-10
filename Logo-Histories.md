@@ -3,22 +3,22 @@
 ![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2683.png)
 
 ## Textcraft Pro
-### 201?-present
+### 2016-present
 ![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2684.png)
 
-### 201?-present (secondary) 
+### 2016-present (secondary) 
 ![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2658.png)
 
 # Glowtxt Logo History
-## 20??-present
+## 2009-present
 ![Test](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/glowtxtcom.gif)
 
 # Pookatoo Logo History
-## 20??-present 
+## 2012-present 
 ![Test](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2682.gif)
 
 # Glitterboo Logo History
-## 20??-present
+## 2010-present
 ![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2681.png)
 
 # TiltShiftMaker Logo History
