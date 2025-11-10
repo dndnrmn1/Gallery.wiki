@@ -27,7 +27,7 @@ This logo appears in the front page for Textcraft Pro users.
 #### Alternate logo
 ![IMG_2912 png](https://github.com/user-attachments/assets/c264c952-787e-49c7-93a3-e1452d111363)
 
-This logo has been used by some videos of Glitterboo Video and it’s was used in the websites of Glowtxt and Pookatoo.
+This logo has been used by some videos of Glitterboo Video and it’s was used in the websites of Glowtxt and Pookatoo. Also, “Purple!” style in Glowtxt with text Glitterboo was to make it but due to an update from Moonstar Networks, the “Purple!” style in Glowtxt was changed to a different font because of that it was not clear if there where freely available for commercial use, Due to this update, It is no longer the Glitterboo logo font.
 ##### Animated version
 
 # TiltShiftMaker Logo History
