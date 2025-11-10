@@ -29,3 +29,5 @@ This logo was used for a short time.
 
 ## 2010-present
 ![Test](https://raw.githubusercontent.com/dndnrmn1/Gallery/367fa7006063012d3f4976e9027058a0398fe53e/TiltShiftMaker%20logo.png)
+
+In 2010, Moonstar Networks updated the logo, changed the “Maker” text that has been a part of the “TiltShift” text style.
