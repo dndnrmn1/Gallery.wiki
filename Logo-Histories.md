@@ -7,7 +7,7 @@
 ![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2684.png)
 
 ### 2016-present (secondary) 
-![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2658.png)
+![](https://static1.textcraft.net/img/txpro-logo.png)
 
 This logo appears in the front page for Textcraft Pro users.
 
