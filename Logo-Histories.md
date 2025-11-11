@@ -5,10 +5,10 @@
 The logo was still used in all pages for Pro users except for the front page.
 
 ## Textcraft Pro
-### 2016-present
+### 2015-present
 ![](https://static1.textcraft.net/img/txpro-header-big2a.png)
 
-### 2016-present (secondary) 
+### 2015-present (secondary) 
 ![](https://static1.textcraft.net/img/txpro-logo.png)
 
 This logo appears in the front page for Textcraft Pro users.
