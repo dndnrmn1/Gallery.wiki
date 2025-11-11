@@ -4,7 +4,7 @@
 
 ## Textcraft Pro
 ### 2016-present
-![](https://static1.textcraft.net/img/txpro-header-big-2a.png)
+![](https://static1.textcraft.net/img/txpro-header-big2a.png)
 
 ### 2016-present (secondary) 
 ![](https://static1.textcraft.net/img/txpro-logo.png)
