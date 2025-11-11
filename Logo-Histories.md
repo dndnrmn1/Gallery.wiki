@@ -4,7 +4,7 @@
 
 ## Textcraft Pro
 ### 2016-present
-![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2684.png)
+![](https://static1.textcraft.net/img/txpro-header-big-2a.png)
 
 ### 2016-present (secondary) 
 ![](https://static1.textcraft.net/img/txpro-logo.png)
