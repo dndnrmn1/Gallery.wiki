@@ -1,6 +1,8 @@
 # Textcraft Logo History
-## 2013-present (Free users primary, pro users secondary)
+## 2013-present
 ![](https://raw.githubusercontent.com/dndnrmn1/Gallery/refs/heads/main/IMG_2683.png)
+
+The logo was still used in all pages for Pro users except for the front page.
 
 ## Textcraft Pro
 ### 2016-present
