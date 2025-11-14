@@ -33,6 +33,11 @@
 ## Lavender-like colors
 <img width="510" height="220" alt="output-onlinepngtools 30" src="https://github.com/user-attachments/assets/16e1c275-0e8a-49cc-aa4c-6142930d281f" />
 
-# Hex version 
+### Hex version 
 <img width="510" height="220" alt="output-onlinepngtools 31" src="https://github.com/user-attachments/assets/fb14743d-f1f4-40ea-8ba3-ba4c85358aca" />
 
+## Sunflower-like colors
+<img width="510" height="220" alt="output-onlinepngtools 32" src="https://github.com/user-attachments/assets/712e57f8-ffac-4876-9609-8a18621a99c6" />
+
+### Hex version
+<img width="510" height="220" alt="output-onlinepngtools 33" src="https://github.com/user-attachments/assets/d4d91a61-3818-4461-a88a-536b5c99a77d" />
