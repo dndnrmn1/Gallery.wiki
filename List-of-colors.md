@@ -30,3 +30,9 @@
 ### Hex version
 <img width="510" height="220" alt="output-onlinepngtools 29" src="https://github.com/user-attachments/assets/cbcc5241-8107-4a0b-b288-8572448a29bd" />
 
+## Lavender-like colors
+<img width="510" height="220" alt="output-onlinepngtools 30" src="https://github.com/user-attachments/assets/16e1c275-0e8a-49cc-aa4c-6142930d281f" />
+
+# Hex version 
+<img width="510" height="220" alt="output-onlinepngtools 31" src="https://github.com/user-attachments/assets/fb14743d-f1f4-40ea-8ba3-ba4c85358aca" />
+
