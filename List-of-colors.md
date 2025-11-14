@@ -5,8 +5,10 @@
 <img width="510" height="220" alt="output-onlinepngtools 22" src="https://github.com/user-attachments/assets/102f1986-102e-4897-a8b7-7f36126fecf7" />
 
 # Dark colors
-<img width="2040" height="880" alt="output-onlinepngtools 25" src="https://github.com/user-attachments/assets/6c91b5a3-f354-4e93-9762-8e3a1a8cee64" />
-<img width="2040" height="880" alt="output-onlinepngtools 24" src="https://github.com/user-attachments/assets/02434ecc-e98a-4092-984d-cf924f0fbe1c" />
+<img width="510" height="220" alt="output-onlinepngtools 24" src="https://github.com/user-attachments/assets/02434ecc-e98a-4092-984d-cf924f0fbe1c" />
+
+## Hex version
+<img width="510" height="220" alt="output-onlinepngtools 25" src="https://github.com/user-attachments/assets/6c91b5a3-f354-4e93-9762-8e3a1a8cee64" />
 
 # Chartreuse nearby colors
 <img width="510" height="220" alt="output-onlinepngtools 19" src="https://github.com/user-attachments/assets/ffef1b33-9e40-4a42-9c2b-bb00ac49c52b" />
