@@ -16,3 +16,10 @@
 ## Hex version
 <img width="510" height="220" alt="output-onlinepngtools 23" src="https://github.com/user-attachments/assets/31dab8a2-d1df-454d-aaf6-02a1d636c7df" />
 
+# Black and white colors
+<img width="510" height="220" alt="output-onlinepngtools 26" src="https://github.com/user-attachments/assets/cf5a78c4-8863-4c66-9ea8-ffef4d0ded7e" />
+
+## Hex version
+<img width="510" height="220" alt="output-onlinepngtools 27" src="https://github.com/user-attachments/assets/52f09132-f49a-426b-8a6e-6224c6a5fa1e" />
+
+
