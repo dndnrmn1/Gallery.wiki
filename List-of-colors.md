@@ -1,3 +1,9 @@
+# Web colors
+## All web colors
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/SVG_Recognized_color_keyword_names.svg/960px-SVG_Recognized_color_keyword_names.svg.png)
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/SVG1.1_Color_Swatch.svg/640px-SVG1.1_Color_Swatch.svg.png)
+
 # Pastel colors
 <img width="510" height="220" alt="output-onlinepngtools 21" src="https://github.com/user-attachments/assets/d8661ead-6904-4e78-9e05-abcb0575ef3b" />
 
