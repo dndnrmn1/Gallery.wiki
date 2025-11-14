@@ -22,4 +22,11 @@
 ## Hex version
 <img width="510" height="220" alt="output-onlinepngtools 27" src="https://github.com/user-attachments/assets/52f09132-f49a-426b-8a6e-6224c6a5fa1e" />
 
+# Flower-like colors
+
+## Rose-like colors
+<img width="510" height="220" alt="output-onlinepngtools 28" src="https://github.com/user-attachments/assets/94cac821-3e82-4fcc-b4c2-0c79ff76eefc" />
+
+### Hex version
+<img width="510" height="220" alt="output-onlinepngtools 29" src="https://github.com/user-attachments/assets/cbcc5241-8107-4a0b-b288-8572448a29bd" />
 
