@@ -63,5 +63,9 @@ This is the Mega-6 size example with the 34 pixels border size.
 * **File size:** 9.2 MB
 * **Colour format:** approx. 24-bit Truecolour
 
+# Speedrun of making Mega-6 text
+
+[Link to video](https://drive.google.com/file/d/1--rk-oAG9AxZV7ziNF8vsXW5_UNGWZKO/view?usp=sharing)
+
 # Continuation
 The fourth one is the addition of new 5 fonts, which users can use more fonts to create even more text styles. The new 5 fonts is, Dot Matrix, Orbitron (same font as used in Glowtxt), Press Start 2P, Pixelify Sans and Tiny5. The fifth and last one is downloading as a custom name, which is awesome to have custom names. When you click the download button, you will go through the download process, which shows a text input and a change name button so you can have custom file names. The estimated time Textcraft will add those 5 expansions is September 18, 2032.
