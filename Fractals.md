@@ -54,7 +54,7 @@ In this example, we generate the Levy diamonds fractal, which is drawn from a 3-
 
 ## Description
 
-In this image, we set the reduction ratio to 2.4 and generate the dusty dust version of the Cantor dust fractal. We recursively chop the unit square to the depth of eight, which produces 4⁸⁻¹ = 4⁷ = 65535 particles (really many particles). As with every recursive step, the side of new squares decreases 2.4 times, then at depth eight, the side of the smallest dust particle is 2.4⁸⁻¹ = 2.4⁷ ≈ over 80 times smaller than of the original square. The white dust particles are drawn on a light green color canvas, which is 2000x2000px in size.
+In this image, we set the reduction ratio to 2.4 and generate the dusty dust version of the Cantor dust fractal. We recursively chop the unit square to the depth of eight, which produces 4⁸⁻¹ = 4⁷ = 65535 particles (really many particles). If the dusty dust version of the Cantor dust was selected, As with every recursive step, the side of new squares decreases 2.4 times, then at depth eight, the side of the smallest dust particle is 2.4⁸⁻¹ = 2.4⁷ ≈ over 80 times smaller than of the original square. The white dust particles are drawn on a light green color canvas, which is 2000x2000px in size.
 
 # High-detailed Peano curve
 <img width="800" height="800" alt="output-onlinetools 27" src="https://github.com/user-attachments/assets/0065cf93-5c69-45fe-be4a-0e4c5d843a2c" />
