@@ -72,6 +72,13 @@ In this image, we set the reduction ratio to 2.4 and generate the dusty dust ver
 ## Description
 In this image, we generate a tenth-order v-fractal tree with branches growing in the southern direction. We set the canvas to 2000 by 1200 pixels in size and use a thistle color for the bark with 1 pixel in width.
 
+# A Impossible Hilbert Maze
+<img width="800" height="800" alt="output-onlinetools 45" src="https://github.com/user-attachments/assets/b06387c3-3081-4e64-b37e-98e5f827c906" />
+
+## Description 
+
+In this image, we've set the recursion depth to 9. We've chosen a green color for the curve and it makes this image look like a maze. We call it a hard Hilbert Maze. (Fun stuff: If you change the depth to 11, then the fractal will fill the entire space.)
+
 # Curly Tree fractal
 <img width="800" height="800" alt="output-onlinetools 29" src="https://github.com/user-attachments/assets/19a3ee9b-3916-4ae9-997b-90be039eadbb" />
 
