@@ -9,3 +9,5 @@ In this image, we generate a icosagon fractal (the base is a twenty-sided polygo
 
 ## Description 
 In this image, we've selected the third form that uses a single long ice needle as the generator. It creates a frigid stellar anti-dendrite fractal based on a pentagon. The long single spike motif is very similar to the single spike motif but it's 2 times longer. As a result, we get a completely different fractal. We draw the 5th recursive step on a pompadour color canvas.
+
+# Double-bent Dodecaice Fractal
