@@ -27,12 +27,19 @@ In this image, we set the dodecagon ice crystal as a base and generate the dodec
 <img width="800" height="800" alt="output-onlinetools 37" src="https://github.com/user-attachments/assets/03bce5d1-dd17-4c3f-9ddb-19012950d1a6" />
 
 ## Description 
-This image uses the double spike generator on a octagon base. As one of the spikes is pointing inside the octagon and the other spike is pointing outside the octagon, we get a symmetric octagon with icy spikes pointing in all directions around the octagon. It draws a light sky blue curve for six iterative steps on a maroon canvas with the size of 2000x2000 pixels.
+This image uses the double spike generator on an octagon base. As one of the spikes is pointing inside the octagon and the other spike is pointing outside the octagon, we get a symmetric octagon with icy spikes pointing in all directions around the octagon. It draws a light sky blue curve for six iterative steps on a maroon canvas with the size of 2000x2000 pixels.
+
+# Glacial Hexagon Fractal
+<img width="800" height="800" alt="output-onlinetools 42" src="https://github.com/user-attachments/assets/8e0c986a-f7fc-4066-b3b7-6d686491a61c" />
+
+## Description
 
 # Starfish Octadendrite (Similar to a Meridiastra calcar)
 <img width="800" height="800" alt="output-onlinetools 38" src="https://github.com/user-attachments/assets/5c6a366e-a645-474c-b3a4-2ab5319d7aee" />
 
 ## Description
+
+In this image, we iterate the glacial fractal from a hexagon and a bent spike. As the spike is pointing outwards the glacial ice also expands outwards. We run 5 iterations of the algorithm and draw this fractal on a gold color background with the size of 2000px by 2000px and also a navy blue stroke.
 
 This image applies the "Starfish Mode" to the octadentrite fractal. In this case, all eight dendrites point inside the octagon and as a result, we get a fractal that is a 50/50 match to a starfish and also similar to a Meridiastra calcar! We draw a 5th order curve on a light pink canvas, using a light pink line and pink color fill.
 
