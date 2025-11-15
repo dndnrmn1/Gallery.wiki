@@ -19,3 +19,9 @@ In this image, we set the dodecagon ice crystal as a base and generate the dodec
 
 # High-detailed Peano curve
 <img width="800" height="800" alt="output-onlinetools 27" src="https://github.com/user-attachments/assets/0065cf93-5c69-45fe-be4a-0e4c5d843a2c" />
+
+# Ten Iterations of a V-fractal
+<img width="800" height="400" alt="output-onlinetools 28" src="https://github.com/user-attachments/assets/c415cb60-211d-4f2b-84fd-5328ad71d88b" />
+
+## Description
+In this example, we generate a tenth-order v-fractal tree with branches growing in the southern direction. We set the canvas to 2000 by 1200 pixels in size and use a thistle color for the bark with 1 pixel in width.
