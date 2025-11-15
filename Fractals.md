@@ -41,3 +41,8 @@ In this image, we draw a canopy that mildly curls in on itself on the right side
 
 # HD twin dragon curves
 <img width="800" height="400" alt="output-onlinetools 36" src="https://github.com/user-attachments/assets/42ff3389-79e5-4491-8605-220b1d2a71d7" />
+
+## Description
+This example gives a detailed view of twin Heighway fractal. By setting the recursion level to 11 iterations, we can see how this fractal is made of individual line segments that form a mesh of interconnected rectangles. We've chosen complementary colors for the drawing to make it maximally attractive. It uses a governor-bay color for the first dragon, thunderbird color for the second dragon, and anakiwa color for the background. It sets the line segment width to 7 pixels and canvas space to 800x1000 pixels. There is a direct link to edit online, the link is [here](https://onlinetools.com/fractal/draw-twin-heighway-fractal?iterations=18&width=7000&height=5000&line-width=3&background-color=Lightseagreen&dragon-1-color=Seagreen&dragon-2-color=purple&padding=10&direction=up).
+
+
