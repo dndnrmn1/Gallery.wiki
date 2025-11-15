@@ -16,3 +16,6 @@ In this image, we've selected the third form that uses a single long ice needle 
 
 ## Description
 In this image, we set the dodecagon ice crystal as a base and generate the dodecaice fractal using the double-bent spike motif. In this case, the ice needles grow to both sides of the line segment (this is why we get the crystal forming inside and outside of the dodecagon) and they both bend at 45 degrees but in opposite directions. We use a large canvas of 2000x2000 pixels, and create 5 recursive replacements with a magenta color generator line on a dark green background.
+
+# High-detailed Peano curve
+<img width="800" height="800" alt="output-onlinetools 27" src="https://github.com/user-attachments/assets/0065cf93-5c69-45fe-be4a-0e4c5d843a2c" />
