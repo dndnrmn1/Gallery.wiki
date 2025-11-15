@@ -29,6 +29,13 @@ In this image, we set the dodecagon ice crystal as a base and generate the dodec
 ## Description 
 This image uses the double spike generator on a octagon base. As one of the spikes is pointing inside the octagon and the other spike is pointing outside the octagon, we get a symmetric octagon with icy spikes pointing in all directions around the octagon. It draws a light sky blue curve for six iterative steps on a maroon canvas with the size of 2000x2000 pixels.
 
+# Starfish Octadendrite
+<img width="800" height="800" alt="output-onlinetools 38" src="https://github.com/user-attachments/assets/5c6a366e-a645-474c-b3a4-2ab5319d7aee" />
+
+## Description
+
+This example applies the "Starfish Mode" to the octadentrite fractal. In this case, all eight dendrites point inside the octagon and as a result, we get a fractal that is a 50/50 match to a starfish! We draw a 5th order curve on a light pink canvas, using a light pink line and pink color fill.
+
 # High-detailed Peano curve
 <img width="800" height="800" alt="output-onlinetools 27" src="https://github.com/user-attachments/assets/0065cf93-5c69-45fe-be4a-0e4c5d843a2c" />
 
