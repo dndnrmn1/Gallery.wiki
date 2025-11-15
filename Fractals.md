@@ -90,4 +90,4 @@ This image gives a very high detailed view of twin Heighway fractal. By setting 
 
 
 ## Description 
-This image illustrates the H-fractal at the ninth iteration stage. There are 4⁰ + 4¹ + 4² + 4³ + 4⁴ + 4⁵ + 4⁶ + 4⁷ = 87420 H characters. We've adjusted the options so that the H chars are drawn horizontally in a peach puff colored 2000x2000 space with peru line color.
+This image illustrates the H-fractal at the ninth iteration stage. There are 4⁰ + 4¹ + 4² + 4³ + 4⁴ + 4⁵ + 4⁶ + 4⁷ = 21845 H characters. We've adjusted the options so that the H chars are drawn horizontally in a peach puff colored 2000x2000 space with peru line color.
