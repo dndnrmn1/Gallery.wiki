@@ -47,7 +47,7 @@ In this image, we have selected the "Inside Levy Tapestry" fractal type and gene
 <img width="800" height="600" alt="output-onlinetools 40" src="https://github.com/user-attachments/assets/f9f345fb-5bd4-481b-9e9e-138cb8fac846" />
 
 ## Description
-In this example, we generate the Levy diamonds fractal, which is drawn from a 3-sided equal trapezium with a 30-degree angle at the base. We display 14 recursive steps of the Levy diamond curve on a magenta 900px-by-600px area with the stroke being light green.
+In this example, we generate the Levy diamonds fractal, which is drawn from a 3-sided equal trapezium with a 30-degree angle at the base. We display 14 recursive steps of the Levy diamond curve on a magenta 4000px-by-3000px area with the stroke being light green.
 
 # High-detailed Peano curve
 <img width="800" height="800" alt="output-onlinetools 27" src="https://github.com/user-attachments/assets/0065cf93-5c69-45fe-be4a-0e4c5d843a2c" />
