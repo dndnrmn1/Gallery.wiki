@@ -39,3 +39,5 @@ In this image, we generate a tenth-order v-fractal tree with branches growing in
 
 In this image, we draw a canopy that mildly curls in on itself on the right side from below. The angles make 25 and 45 degrees with the direction of the trunk. We generate the tree from a 20-pixel thick trunk and reduce its thickness 0.9 and 0.86 times in every recursion. The lengths of the left and right branches are contracted equals to 0.7. We can now get a curly tree. We generate 16 recursions on an 2000x2000 pixel canvas and apply a gold-coral gradient for the tree from the trunk to the twigs.
 
+# HD twin dragon curves
+<img width="800" height="125" alt="output-onlinetools 36" src="https://github.com/user-attachments/assets/42ff3389-79e5-4491-8605-220b1d2a71d7" />
