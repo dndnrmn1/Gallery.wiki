@@ -49,6 +49,13 @@ In this image, we have selected the "Inside Levy Tapestry" fractal type and gene
 ## Description
 In this example, we generate the Levy diamonds fractal, which is drawn from a 3-sided equal trapezium with a 30-degree angle at the base. We display 14 recursive steps of the Levy diamond curve on a magenta 4000px-by-3000px area with the stroke being light green.
 
+# Too Many Dust Particles
+<img width="800" height="800" alt="output-onlinetools 41" src="https://github.com/user-attachments/assets/4430722a-980e-4a78-9dad-44bcdbbd8714" />
+
+## Description
+
+In this example, we set the reduction ratio to 2.4 and generate the dusty dust version of the Cantor dust fractal. We recursively chop the unit square to the depth of eight, which produces 4⁸⁻¹ = 4⁷ = 65535 particles. As with every recursive step, the side of new squares decreases 2.4 times, then at depth six, the side of the smallest dust particle is 2.4⁸⁻¹ = 2.4⁷ ≈ over 80 times smaller than of the original square. The white dust particles are drawn on a light green color canvas, which is 2000x2000px in size.
+
 # High-detailed Peano curve
 <img width="800" height="800" alt="output-onlinetools 27" src="https://github.com/user-attachments/assets/0065cf93-5c69-45fe-be4a-0e4c5d843a2c" />
 
