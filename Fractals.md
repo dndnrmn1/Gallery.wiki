@@ -54,7 +54,7 @@ In this image, we have selected the "Inside Levy Tapestry" fractal type and gene
 <img width="800" height="600" alt="output-onlinetools 40" src="https://github.com/user-attachments/assets/f9f345fb-5bd4-481b-9e9e-138cb8fac846" />
 
 ## Description
-In this example, we generate the Levy diamonds fractal, which is drawn from a 3-sided equal trapezium with a 30-degree angle at the base. We display 14 recursive steps of the Levy diamond curve on a magenta 4000px-by-3000px area with the stroke being light green.
+In this image, we generate the Levy diamonds fractal, which is drawn from a 3-sided equal trapezium with a 30-degree angle at the base. We display 14 recursive steps of the Levy diamond curve on a magenta 4000px-by-3000px area with the stroke being light green.
 
 # Too Many Dust Particles
 <img width="800" height="800" alt="output-onlinetools 41" src="https://github.com/user-attachments/assets/4430722a-980e-4a78-9dad-44bcdbbd8714" />
@@ -90,4 +90,4 @@ This image gives a very high detailed view of twin Heighway fractal. By setting 
 
 
 ## Description 
-This example illustrates the H-fractal at the ninth iteration stage. There are 4⁰ + 4¹ + 4² + 4³ + 4⁴ + 4⁵ 4⁶ 4⁷ = 87420 H characters. We've adjusted the options so that the H chars are drawn horizontally in a peach puff colored 2000x2000 space with peru line color.
+This image illustrates the H-fractal at the ninth iteration stage. There are 4⁰ + 4¹ + 4² + 4³ + 4⁴ + 4⁵ + 4⁶ + 4⁷ = 87420 H characters. We've adjusted the options so that the H chars are drawn horizontally in a peach puff colored 2000x2000 space with peru line color.
