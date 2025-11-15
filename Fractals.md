@@ -77,7 +77,7 @@ In this image, we generate a tenth-order v-fractal tree with branches growing in
 
 ## Description 
 
-In this image, we've set the recursion depth to 9. We've chosen a green color for the curve and it makes this image look like a maze. We call it a hard Hilbert Maze. (Fun stuff: If you change the depth to 11, then the fractal will fill the entire space.)
+In this image, we've set the recursion depth to 9. We've chosen a blue color for the curve and it makes this image look like a maze. We call it a hard Hilbert Maze. (Fun stuff: If you change the depth to 11, then the fractal will fill the entire space.)
 
 # Curly Tree fractal
 <img width="800" height="800" alt="output-onlinetools 29" src="https://github.com/user-attachments/assets/19a3ee9b-3916-4ae9-997b-90be039eadbb" />
