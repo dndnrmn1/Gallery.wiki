@@ -9,7 +9,7 @@ In this image, we generate a icosagon fractal (the base is a twenty-sided polygo
 <img width="800" height="800" alt="output-onlinetools 31" src="https://github.com/user-attachments/assets/be0c61e9-472b-40f1-af8c-4a6ef366bda6" />
 
 ## Description 
-In this image, we generate a multiflake fractal with a regular nonagon in the base (nona means nine). We evolve it for 4 iterations and get a nonagon fractal with 9^(4 - 1) = 729 nonagons. We use a givry color canvas of 2000x2000 pixels, a black line for the borders of nonagons and a green color for nonagon fill. A nonagon multiflake is also called a Sierpinski Nonagon.[^1]
+In this image, we generate a multiflake fractal with a regular nonagon in the base (nona means nine). We evolve it for 4 iterations and get a nonagon fractal with 9^(4 - 1) = 729 nonagons. We use a givry color canvas of 2000x2000 pixels, a black line for the borders of nonagons and a green color for nonagon fill. A nonagon multiflake is also called a Sierpinski Nonagon, According to the [Fractal Arts Wiki from Fandom](https://fractal.fandom.com/wiki/Sierpinski_Polyflakes?file=Sierpinski_Enneagon_%28Nonagon%29.png).
 
 # Anti-decagon Arctic Fractal
 <img width="800" height="800" alt="output-onlinetools 26" src="https://github.com/user-attachments/assets/2292e7e7-1e34-4e76-b6fb-23290c5db1d4" />
@@ -38,8 +38,4 @@ In this image, we generate a tenth-order v-fractal tree with branches growing in
 ## Description
 
 In this image, we draw a canopy that mildly curls in on itself on the right side from below. The angles make 25 and 45 degrees with the direction of the trunk. We generate the tree from a 20-pixel thick trunk and reduce its thickness 0.9 and 0.86 times in every recursion. The lengths of the left and right branches are contracted equals to 0.7. We can now get a curly tree. We generate 16 recursions on an 2000x2000 pixel canvas and apply a gold-coral gradient for the tree from the trunk to the twigs.
-
-# References
-
-[^1]: According to the [Fractal Arts Wiki from Fandom](https://fractal.fandom.com/wiki/Sierpinski_Polyflakes?file=Sierpinski_Enneagon_%28Nonagon%29.png)
 
