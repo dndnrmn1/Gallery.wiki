@@ -6,8 +6,13 @@
 In this image, we generate a icosagon fractal (the base is a twenty-sided polygon). As its internal angle is 162° degrees, the Koch curve around it has 180°-162° = 18° degrees. Because of its stunning symmetry, this fractal type is often used to design necklaces. If you count carefully, you'll find there are 20^(4 - 1) = 8000 icosagons in this drawing. Icosagons are drawn with orange ink on a dark orange background and filled with a light orange color. This fractal making process is laggy and might cause web crashes if has been made again.
 
 # Anti-decagon Arctic Fractal
+<img width="800" height="800" alt="output-onlinetools 26" src="https://github.com/user-attachments/assets/2292e7e7-1e34-4e76-b6fb-23290c5db1d4" />
 
 ## Description 
-In this image, we've selected the third form that uses a single long ice needle as the generator. It creates a frigid stellar anti-dendrite fractal based on a pentagon. The long single spike motif is very similar to the single spike motif but it's 2 times longer. As a result, we get a completely different fractal. We draw the 5th recursive step on a pompadour color canvas.
+In this image, we've selected the third form that uses a single long ice needle as the generator. It creates a frigid stellar anti-dendrite fractal based on a decagon. The long single spike motif is very similar to the single spike motif but it's 2 times longer. As a result, we get a completely different fractal. We draw the 10th recursive step on a pompadour color canvas.
 
 # Double-bent Dodecaice Fractal
+<img width="800" height="800" alt="output-onlinetools 25" src="https://github.com/user-attachments/assets/fdc3f337-35ed-4f4e-9e1a-ed02b6a08e6e" />
+
+## Description
+In this image, we set the dodecagon ice crystal as a base and generate the dodecaice fractal using the double-bent spike motif. In this case, the ice needles grow to both sides of the line segment (this is why we get the crystal forming inside and outside of the dodecagon) and they both bend at 45 degrees but in opposite directions. We use a large canvas of 2000x2000 pixels, and create 5 recursive replacements with a yellow color generator line on a black background.
