@@ -34,12 +34,12 @@ This image uses the double spike generator on an octagon base. As one of the spi
 
 ## Description
 
+In this image, we iterate the glacial fractal from a hexagon and a bent spike. As the spike is pointing outwards the glacial ice also expands outwards. We run 5 iterations of the algorithm and draw this fractal on a gold color background with the size of 2000px by 2000px and also a navy blue stroke 6 pixels in width.
+
 # Starfish Octadendrite (Similar to a Meridiastra calcar)
 <img width="800" height="800" alt="output-onlinetools 38" src="https://github.com/user-attachments/assets/5c6a366e-a645-474c-b3a4-2ab5319d7aee" />
 
 ## Description
-
-In this image, we iterate the glacial fractal from a hexagon and a bent spike. As the spike is pointing outwards the glacial ice also expands outwards. We run 5 iterations of the algorithm and draw this fractal on a gold color background with the size of 2000px by 2000px and also a navy blue stroke.
 
 This image applies the "Starfish Mode" to the octadentrite fractal. In this case, all eight dendrites point inside the octagon and as a result, we get a fractal that is a 50/50 match to a starfish and also similar to a Meridiastra calcar! We draw a 5th order curve on a light pink canvas, using a light pink line and pink color fill.
 
