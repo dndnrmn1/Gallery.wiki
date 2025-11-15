@@ -5,6 +5,12 @@
 ## Description
 In this image, we generate a icosagon fractal (the base is a twenty-sided polygon). As its internal angle is 162° degrees, the Koch curve around it has 180°-162° = 18° degrees. Because of its stunning symmetry, this fractal type is often used to design necklaces. If you count carefully, you'll find there are 20^(4 - 1) = 8000 icosagons in this drawing. Icosagons are drawn with orange ink on a dark orange background and filled with a light orange color. This fractal making process is laggy and might cause web crashes if has been made again.
 
+# Sierpinski Nonagon
+<img width="800" height="800" alt="output-onlinetools 31" src="https://github.com/user-attachments/assets/be0c61e9-472b-40f1-af8c-4a6ef366bda6" />
+
+## Description 
+In this example, we generate a multiflake fractal with a regular nonagon in the base (nona means nine). We evolve it for 4 iterations and get a nonagon fractal with 9^(4 - 1) = 729 nonagons. We use a givry color canvas of 2000x2000 pixels, a black line for the borders of nonagons and a green color for nonagon fill. A nonagon multiflake is also called a Sierpinski Nonagon.
+
 # Anti-decagon Arctic Fractal
 <img width="800" height="800" alt="output-onlinetools 26" src="https://github.com/user-attachments/assets/2292e7e7-1e34-4e76-b6fb-23290c5db1d4" />
 
