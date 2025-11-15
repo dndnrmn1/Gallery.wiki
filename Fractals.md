@@ -41,5 +41,5 @@ In this image, we draw a canopy that mildly curls in on itself on the right side
 
 # References
 
-[^1]:According to the [Fractal Arts Wiki from Fandom](https://fractal.fandom.com/wiki/Sierpinski_Polyflakes?file=Sierpinski_Enneagon_%28Nonagon%29.png)
+[^1]: According to the [Fractal Arts Wiki from Fandom](https://fractal.fandom.com/wiki/Sierpinski_Polyflakes?file=Sierpinski_Enneagon_%28Nonagon%29.png)
 
