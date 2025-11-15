@@ -15,7 +15,7 @@ In this image, we generate a multiflake fractal with a regular nonagon in the ba
 <img width="800" height="800" alt="output-onlinetools 26" src="https://github.com/user-attachments/assets/2292e7e7-1e34-4e76-b6fb-23290c5db1d4" />
 
 ## Description 
-In this image, we've selected the third form that uses a single long ice needle as the generator. It creates a frigid stellar anti-dendrite fractal based on a decagon. The long single spike motif is very similar to the single spike motif but it's 2 times longer. As a result, we get a completely different fractal. We draw the 10th recursive step on a pompadour color canvas.
+In this image, we've selected the third form that uses a single long ice needle as the generator. It creates a frigid stellar anti-dendrite fractal based on a decagon. The long single spike motif is very similar to the single spike motif but it's 2 times longer. As a result, we get a completely different fractal. We draw the 5th recursive step on a pompadour color canvas.
 
 # Double-bent Dodecaice Fractal
 <img width="800" height="800" alt="output-onlinetools 25" src="https://github.com/user-attachments/assets/fdc3f337-35ed-4f4e-9e1a-ed02b6a08e6e" />
