@@ -34,7 +34,20 @@ This image uses the double spike generator on a octagon base. As one of the spik
 
 ## Description
 
-This example applies the "Starfish Mode" to the octadentrite fractal. In this case, all eight dendrites point inside the octagon and as a result, we get a fractal that is a 50/50 match to a starfish and also similar to a Meridiastra calcar! We draw a 5th order curve on a light pink canvas, using a light pink line and pink color fill.
+This image applies the "Starfish Mode" to the octadentrite fractal. In this case, all eight dendrites point inside the octagon and as a result, we get a fractal that is a 50/50 match to a starfish and also similar to a Meridiastra calcar! We draw a 5th order curve on a light pink canvas, using a light pink line and pink color fill.
+
+# Levy Tapestry on the Inside
+<img width="800" height="800" alt="output-onlinetools 39" src="https://github.com/user-attachments/assets/077303dd-e4dd-4091-a922-07685013956f" />
+
+## Description
+
+In this image, we have selected the "Inside Levy Tapestry" fractal type and generate 18 stages for it. As you can see, the curves for this type overlap, which is rare in fractals. We use a 2000- by 2000-pixel space, filled with magenta color. For the Levy tapestry, we use a light green color line with a thickness of 2 pixels.
+
+# Levy Diamonds
+<img width="800" height="600" alt="output-onlinetools 40" src="https://github.com/user-attachments/assets/f9f345fb-5bd4-481b-9e9e-138cb8fac846" />
+
+## Description
+In this example, we generate the Levy diamonds fractal, which is drawn from a 3-sided equal trapezium with a 30-degree angle at the base. We display 14 recursive steps of the Levy diamond curve on a magenta 900px-by-600px area with the stroke being light green.
 
 # High-detailed Peano curve
 <img width="800" height="800" alt="output-onlinetools 27" src="https://github.com/user-attachments/assets/0065cf93-5c69-45fe-be4a-0e4c5d843a2c" />
