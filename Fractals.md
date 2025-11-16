@@ -111,7 +111,21 @@ In this image, the Pythagoras fractal grows to an extraordinary shape because th
 <img width="800" height="800" alt="output-onlinetools 54" src="https://github.com/user-attachments/assets/20d16b4f-9396-4889-a59d-1214c489324d" />
 
 ## Description 
-In this example, we generate a semi-coniferous Pythagoras tree. That means that the left and right angles alternate every two levels. That is, on the first and second level, the left bend angle is 35.8°, on the third and fourth 90° - 35.8° = 54.2°, on the fifth and sixth 35.8° again, and so on. We set the width of the base rectangle to 20% less than its height and perform 15 iterative steps. We use an individual branch gradient from medium spring green to plum color for the tree fill, purple to dark sea green color gradient for the background and indigo colored thickness of 1 pixel.
+In this image, we generate a semi-coniferous Pythagoras tree. That means that the left and right angles alternate every two levels. That is, on the first and second level, the left bend angle is 35.8°, on the third and fourth 90° - 35.8° = 54.2°, on the fifth and sixth 35.8° again, and so on. We set the width of the base rectangle to 20% less than its height and perform 15 iterative steps. We use an individual branch gradient from medium spring green to plum color for the tree fill, purple to dark sea green color gradient for the background and indigo colored thickness of 1 pixel.
+
+# Coniferous Pythagoras Fractal
+<img width="800" height="800" alt="output-onlinetools 55" src="https://github.com/user-attachments/assets/e6e7edfd-3949-42e1-afeb-9741533e3196" />
+
+## Description 
+
+In this image, the left and right angles alternate at each recursive level. As a result, the Pythagoras fractal has a shape of a coniferous tree. We set the first left bending angle to 67 degrees that makes our tree to be tilted to the right side. We also set the proportions of the base rectangle to 4:3 to make the tree higher. To make the tree fit nicely in the canvas, we slightly upscalen the width and height in the canvas to 2000 pixels, and draw 15 recursive levels of rectangles with a indigo stroke of 1 pixel.
+
+# Regular Pythagoras Fractal
+<img width="800" height="800" alt="output-onlinetools 56" src="https://github.com/user-attachments/assets/3ea587f6-1515-4b9e-9154-fbd792d0e076" />
+
+## Description
+
+In this image, we set the left bending angle equal to 45 degrees, and the right angle is calculated automatically as follows: 90 - 45 = 45 degrees. With these angles, the interlevel triangles are isosceles, and as a result, the whole tree has mirror symmetry with respect to the vertical axis going through the middle of the trunk. We generate 15 levels of branches, using the colors. We set a purple to dark-sea-green color gradient for the background, a medium spring green to plum color gradient for the tree, which is applied from the tree root to twigs, and a indigo color line for the square border.
 
 # HD twin dragon curves
 <img width="800" height="400" alt="output-onlinetools 36" src="https://github.com/user-attachments/assets/42ff3389-79e5-4491-8605-220b1d2a71d7" />
