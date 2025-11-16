@@ -107,7 +107,11 @@ This image sets different bending angles for the segments and as a result, we ge
 ## Description
 In this image, the Pythagoras fractal grows to an extraordinary shape because the height of the base rectangle is set to be 3.4 times smaller than its width. With these base figure dimensions and the cypress tree type, it looks more like a bush than a tree. We iterate this bush for 11 stages and set the bending angle is 25 degrees. We also use a rectangular canvas of 2000 by 1600 pixels and padding of 10 pixels around the trunk and bush tips.
 
-# WIP
+# Semi-coniferous Pythagoras Fractal
+<img width="800" height="800" alt="output-onlinetools 54" src="https://github.com/user-attachments/assets/20d16b4f-9396-4889-a59d-1214c489324d" />
+
+## Description 
+In this example, we generate a semi-coniferous Pythagoras tree. That means that the left and right angles alternate every two levels. That is, on the first and second level, the left bend angle is 35.8°, on the third and fourth 90° - 35.8° = 54.2°, on the fifth and sixth 35.8° again, and so on. We set the width of the base rectangle to 20% less than its height and perform 15 iterative steps. We use an individual branch gradient from medium spring green to plum color for the tree fill, purple to dark sea green color gradient for the background and indigo colored thickness of 1 pixel.
 
 # HD twin dragon curves
 <img width="800" height="400" alt="output-onlinetools 36" src="https://github.com/user-attachments/assets/42ff3389-79e5-4491-8605-220b1d2a71d7" />
