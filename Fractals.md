@@ -101,6 +101,14 @@ In this image, we draw a canopy that mildly curls in on itself on the right side
 
 This image sets different bending angles for the segments and as a result, we get a wave-like asymmetrical fractal tree. The left rotation angle is 9 degrees and the right is 80 degrees. It also sets the length factor to 0.8 for the left, 0.6 for the right and the width factor to 0.81. It uses a pale goldenrod to light goldenrod gradient for the background and blue to sky blue gradient for the tree that is applied in the tree's growth direction.
 
+# Cypress Pythagoras Fractal
+<img width="800" height="600" alt="output-onlinetools 53" src="https://github.com/user-attachments/assets/deb0b1a3-b5e2-4c38-90a4-ae72d990f9c2" />
+
+## Description
+In this image, the Pythagoras fractal grows to an extraordinary shape because the height of the base rectangle is set to be 3.4 times smaller than its width. With these base figure dimensions and the cypress tree type, it looks more like a bush than a tree. We iterate this bush for 11 stages and set the bending angle is 25 degrees. We also use a rectangular canvas of 2000 by 1600 pixels and padding of 10 pixels around the trunk and bush tips.
+
+# WIP
+
 # HD twin dragon curves
 <img width="800" height="400" alt="output-onlinetools 36" src="https://github.com/user-attachments/assets/42ff3389-79e5-4491-8605-220b1d2a71d7" />
 
