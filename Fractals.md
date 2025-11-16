@@ -105,3 +105,9 @@ This image gives a very high detailed view of twin Heighway fractal. By setting 
 
 ## Description 
 This image illustrates the H-fractal at the ninth iteration stage. There are 4⁰ + 4¹ + 4² + 4³ + 4⁴ + 4⁵ + 4⁶ + 4⁷ = 21845 H characters. We've adjusted the options so that the H chars are drawn horizontally in a peach puff colored 2000x2000 space with peru line color.
+
+# Sierpinski Fractal from 2187 Triangles
+<img width="800" height="800" alt="output-onlinetools 48" src="https://github.com/user-attachments/assets/72104407-8180-418c-8754-0804e8dc53c0" />
+
+## Description 
+In this image, we generate a multi-colored Sierpinski fractal at its 8th iteration stage, which means that it's built from 3⁸⁻¹ = 3⁷ = 2187 triangles. We draw the triangles in medium purple color, fill them with a dark purple color and use lavender color for the canvas area of a size 2000 by 2000 pixels.
