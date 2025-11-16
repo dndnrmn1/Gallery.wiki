@@ -86,6 +86,13 @@ In this image, we've set the recursion depth to 9. We've chosen a blue color for
 
 In this image, we draw a canopy that mildly curls in on itself on the right side from below. The angles make 25 and 45 degrees with the direction of the trunk. We generate the tree from a 20-pixel thick trunk and reduce its thickness 0.9 and 0.86 times in every recursion. The lengths of the left and right branches are contracted equals to 0.7. We can now get a curly tree. We generate 16 recursions on an 2000x2000 pixel canvas and apply a gold-coral gradient for the tree from the trunk to the twigs.
 
+# Wavy Tree Fractal
+<img width="800" height="800" alt="output-onlinetools 46" src="https://github.com/user-attachments/assets/d6505382-b2bd-4f75-ba17-d9d4c94e0d91" />
+
+## Description 
+
+This image sets different bending angles for the segments and as a result, we get a wave-like asymmetrical fractal tree. The left rotation angle is 9 degrees and the right is 80 degrees. It also sets the length factor to 0.8 for the left, 0.6 for the right and the width factor to 0.81. It uses a pale goldenrod to light goldenrod gradient for the background and blue to sky blue gradient for the tree that is applied in the tree's growth direction.
+
 # HD twin dragon curves
 <img width="800" height="400" alt="output-onlinetools 36" src="https://github.com/user-attachments/assets/42ff3389-79e5-4491-8605-220b1d2a71d7" />
 
