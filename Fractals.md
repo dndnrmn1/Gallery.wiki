@@ -114,6 +114,12 @@ This image sets different bending angles for the segments and as a result, we ge
 ## Description
 In this image, the Pythagoras fractal grows to an extraordinary shape because the height of the base rectangle is set to be 3.4 times smaller than its width. With these base figure dimensions and the cypress tree type, it looks more like a bush than a tree. We iterate this bush for 11 stages and set the bending angle is 25 degrees. We also use a rectangular canvas of 2000 by 1600 pixels and padding of 10 pixels around the trunk and bush tips.
 
+## Edited version
+<img width="800" height="600" alt="output-onlinetools 53-tiltshift-2000x1600" src="https://github.com/user-attachments/assets/2c55ff9b-2bc1-42d8-80ac-3dc1dcaeb8b4" />
+
+### Description
+This was edited with TiltShiftMaker and Glitterboo with paid features so it will be better.
+
 # Semi-coniferous Pythagoras Fractal
 <img width="800" height="800" alt="output-onlinetools 54" src="https://github.com/user-attachments/assets/20d16b4f-9396-4889-a59d-1214c489324d" />
 
