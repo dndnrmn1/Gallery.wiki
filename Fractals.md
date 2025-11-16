@@ -1,5 +1,5 @@
 # HD Sierpinski Heptagon (laggy)
-<img width="7000" height="7000" alt="output-onlinetools 49" src="https://github.com/user-attachments/assets/8c153658-8786-4bd3-b424-8101cd7d2dfd" />
+<img width="800" height="800" alt="output-onlinetools 49" src="https://github.com/user-attachments/assets/8c153658-8786-4bd3-b424-8101cd7d2dfd" />
 
 ## Description 
 
