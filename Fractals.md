@@ -1,6 +1,6 @@
 # HD Sierpinski Heptagon (laggy)
 
-[View image](https://github.com/user-attachments/assets/8c153658-8786-4bd3-b424-8101cd7d2dfd)
+[View image](https://drive.google.com/file/d/1xkva-xYPM3haSivkQUF-NwXY170V1v4C/view?usp=sharing)
 
 ## Description 
 
