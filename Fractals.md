@@ -1,3 +1,10 @@
+
+***
+
+<img width="803" height="129" alt="My-own-fractals" src="https://github.com/user-attachments/assets/7155c49d-fbec-45d1-86c8-6d30eb9029c1" />
+
+***
+
 # HD Sierpinski Heptagon (laggy)
 
 [View image](https://drive.google.com/file/d/1xkva-xYPM3haSivkQUF-NwXY170V1v4C/view?usp=sharing)
