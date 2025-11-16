@@ -1,3 +1,10 @@
+# HD Sierpinski Heptagon (laggy)
+<img width="7000" height="7000" alt="output-onlinetools 49" src="https://github.com/user-attachments/assets/8c153658-8786-4bd3-b424-8101cd7d2dfd" />
+
+## Description 
+
+In this example, we generate a multiflake fractal with a regular heptagon in the base (hepta means seven). We evolve it for 4 iterations and get a heptagon fractal with 7^(4 - 1) = 343 heptagons. We use a givry color canvas of 7000x7000 pixels, a black line for the borders of heptagons and a persimmon color for heptagon fill. A heptagon multiflake is also called a Sierpinski Heptagon.
+
 # Icosagon Necklace Fractal (laggy)
 
 <img width="800" height="800" alt="output-onlinetools 24" src="https://github.com/user-attachments/assets/6f7477ce-7f1d-4e22-8ccc-56ec2dcd0274" />
