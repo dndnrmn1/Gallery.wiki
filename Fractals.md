@@ -188,3 +188,9 @@ This example generates the Moore curve with seven iteration step. The fractal cu
 
 ## Description
 In this example, we create a eigth-order dragon triangle fractal with three red-based colors. We use a dark red color for the background, indian red color for the triangle line, and red color for filling the triangle. With only eight iterations, you can already start seeing even more dragon heads emerging.
+
+# Orange Multicolored Triflake Fractal
+<img width="800" height="800" alt="output-onlinetools 63" src="https://github.com/user-attachments/assets/d8fcc6a4-076d-488a-b806-11d8f7f7eeb9" />
+
+## Description 
+In this example, we generate a multi-colored sixth-order Koch triflake. We use all orange colors in the palette for it – a orange-red color for the background, a dark orange color for the Koch star that's formed inside, coral for the triflake islands, and an orange color for the line. We draw this fractal on a 2000 by 2000 pixels canvas with an 8-pixel padding and 6-pixel line width.
