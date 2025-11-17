@@ -150,7 +150,7 @@ This image gives a very high detailed view of twin Heighway fractal. By setting 
 <img width="800" height="400" alt="output-onlinetools 66" src="https://github.com/user-attachments/assets/4d35f49a-3642-4a59-aa4e-598f45687a08" />
 
 ### Description
-The same generated image, but the first dragon with sea green color has been excluded from the image
+The same generated image, but the first dragon with sea green color has been excluded from the image.
 
 # H<sub>9</sub> Fractal
 <img width="800" height="800" alt="output-onlinetools 44" src="https://github.com/user-attachments/assets/5668946d-a322-4011-a3b8-b09440aff931" />
