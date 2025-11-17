@@ -158,3 +158,9 @@ This image illustrates the H-fractal at the ninth iteration stage. There are 4�
 
 ## Description 
 In this image, we generate a multi-colored Sierpinski fractal at its 8th iteration stage, which means that it's built from 3⁸⁻¹ = 3⁷ = 2187 triangles. We draw the triangles in medium purple color, fill them with a dark purple color and use lavender color for the canvas area of a size 2000 by 2000 pixels.
+
+# Stage-five Flowsnake Fractal
+<img width="800" height="800" alt="output-onlinetools 58" src="https://github.com/user-attachments/assets/7cba0e27-29d1-444e-959f-3dc8e0788ebf" />
+
+## Description
+This example displays the fifth stage of Peano-Gosper fractal. Stage five means that it has been iterated five times. This example uses a square canvas with a size of 2000 by 2000 pixels and padding of 10 pixels. It draws a bisque snake line with a thickness of 7 pixels on a dark goldenrod background.
