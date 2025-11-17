@@ -164,3 +164,9 @@ In this image, we generate a multi-colored Sierpinski fractal at its 8th iterati
 
 ## Description
 This example displays the fifth stage of Peano-Gosper fractal. Stage five means that it has been iterated five times. This example uses a square canvas with a size of 2000 by 2000 pixels and padding of 10 pixels. It draws a bisque snake line with a thickness of 7 pixels on a dark goldenrod background.
+
+# Six Iterations of Morton Fractal
+<img width="800" height="800" alt="output-onlinetools 59" src="https://github.com/user-attachments/assets/4d471585-0415-429e-ade1-6cb73cfb661e" />
+
+## Description 
+In this example, we create a 6th-order z-order curve on a square canvas of 2000x2000 pixels. To do this, we use a 4-pixel pen and draw a pink line on a crimson background.
