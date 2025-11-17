@@ -200,3 +200,6 @@ In this image, we generate a multi-colored sixth-order Koch triflake. We use all
 
 ## Description 
 In this image, we draw the original tsquare fractal after 6 iterations. At this stage, this fractal consists of 6 sets of overlapping squares of different sizes. The first set is a single unit-length square, the second set is four half-unit-length squares, the third is twelve quarter-unit-length squares, etc. We paint this fractal in three colors – white for the background, black for square edges, and yellow for square fill.
+
+# Symmetric Cantor Comb
+<img width="800" height="800" alt="output-onlinetools 65" src="https://github.com/user-attachments/assets/917950f2-57bf-4809-8515-82bc5cea1480" />
