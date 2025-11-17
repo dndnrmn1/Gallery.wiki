@@ -5,6 +5,11 @@
 
 ***
 
+# Total of images today
+<img width="600" height="387" alt="CHART-17-Nov-2025-7-48" src="https://github.com/user-attachments/assets/2fe66336-f0b5-4a15-9775-8523065a6aca" />
+
+[Update](https://freetools.textmagic.com/chart-maker?s=691b0b96ce7b4)
+
 # HD Sierpinski Heptagon (laggy)
 
 [View image](https://drive.google.com/file/d/1xkva-xYPM3haSivkQUF-NwXY170V1v4C/view?usp=sharing)
