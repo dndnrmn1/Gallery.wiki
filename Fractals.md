@@ -206,3 +206,10 @@ In this image, we draw the original tsquare fractal after 6 iterations. At this 
 
 ## Description 
 This example draws the comb type of Cantor fractal. This is done by activating the "Comb Mode" option. As a result, all intervals at all recursions are merged together. We remove the padding and generate 6 levels of the comb and it has a total of 32 teeth.
+
+# A Growing Cantor Fractal
+<img width="800" height="400" alt="output-onlinetools 67" src="https://github.com/user-attachments/assets/1a56c8a0-916f-4acf-9029-9d9fdc93387c" />
+<img width="800" height="400" alt="output-onlinetools 68" src="https://github.com/user-attachments/assets/bf394a33-e63e-4237-ae03-b669df079d2e" />
+
+## Description 
+In this example, we generate 6 increasing levels of the symmetric Cantor set. At the first recursion level, the length of an interval length is 3⁽¹⁻⁶⁾ = 3⁻⁵ = 1/3⁵ = 1/243, at the second level, it's 3⁻⁴ = 1/81, at the third, it's 3⁻³ = 1/27, at the fourth, it's 3⁻² = 1/9, at the fifth, it’s 3⁻¹ = 1/3, and at the sixth, it's the entire line of length 1. We use a canary color canvas, 2000x1000 pixels in size with 15-pixel padding. We draw intervals as blocks with a black 5-pixel thick contour and fill them with a deep-sea-green color. Also generated in green colors.
