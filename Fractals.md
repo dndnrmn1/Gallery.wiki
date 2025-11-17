@@ -176,3 +176,9 @@ In this example, we create a 6th-order z-order curve on a square canvas of 2000x
 
 ## Description 
 This example creates an order five Koch fractal with 3072 curve segments it in. The formula used to calculate it is N₅ = 3×4⁶⁻¹ = 3×4⁵ = 3072. It uses two beautiful colors to illustrate it – violet for the area outside of the fractal and purple for the area inside.
+
+# Seven Iterations of Moore Fractal
+<img width="800" height="800" alt="output-onlinetools 61" src="https://github.com/user-attachments/assets/08c93406-0eae-477f-bc55-903b1be730ec" />
+
+## Description 
+This example generates the Moore curve with seven iteration step. The fractal curve is drawn on a dodger blue-colored canvas with dimensions of 2000x2000 pixels. The curve itself is 6px thick and in white color.
