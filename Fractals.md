@@ -170,3 +170,9 @@ This example displays the fifth stage of Peano-Gosper fractal. Stage five means 
 
 ## Description 
 In this example, we create a 6th-order z-order curve on a square canvas of 2000x2000 pixels. To do this, we use a 4-pixel pen and draw a pink line on a crimson background.
+
+# Stage 6 Koch Fractal
+<img width="800" height="800" alt="output-onlinetools 60" src="https://github.com/user-attachments/assets/87e0fe77-94df-4578-8d5a-70eb4c2a0da8" />
+
+## Description 
+This example creates an order five Koch fractal with 768 curve segments it in. The formula used to calculate it is N₅ = 3×4⁵⁻¹ = 3×4⁴ = 768. It uses two beautiful colors to illustrate it – cardinal-pink for the area outside of the fractal and gorse-yellow for the area inside.
