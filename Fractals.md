@@ -11,7 +11,7 @@
 
 ## Description 
 
-In this example, we generate a multiflake fractal with a regular heptagon in the base (hepta means seven). We evolve it for 4 iterations and get a heptagon fractal with 7^(4 - 1) = 343 heptagons. We use a givry color canvas of 7000x7000 pixels, a black line for the borders of heptagons and a persimmon color for heptagon fill. A heptagon multiflake is also called a Sierpinski Heptagon.
+In this image, we generate a multiflake fractal with a regular heptagon in the base (hepta means seven). We evolve it for 4 iterations and get a heptagon fractal with 7^(4 - 1) = 343 heptagons. We use a givry color canvas of 7000x7000 pixels, a black line for the borders of heptagons and a persimmon color for heptagon fill. A heptagon multiflake is also called a Sierpinski Heptagon.
 
 # Icosagon Necklace Fractal (laggy)
 
@@ -163,7 +163,7 @@ In this image, we generate a multi-colored Sierpinski fractal at its 8th iterati
 <img width="800" height="800" alt="output-onlinetools 58" src="https://github.com/user-attachments/assets/7cba0e27-29d1-444e-959f-3dc8e0788ebf" />
 
 ## Description
-This image displays the fifth stage of Peano-Gosper fractal. Stage five means that it has been iterated five times. This example uses a square canvas with a size of 2000 by 2000 pixels and padding of 10 pixels. It draws a bisque snake line with a thickness of 7 pixels on a dark goldenrod background.
+This image displays the fifth stage of Peano-Gosper fractal. Stage five means that it has been iterated five times. This image uses a square canvas with a size of 2000 by 2000 pixels and padding of 10 pixels. It draws a bisque snake line with a thickness of 7 pixels on a dark goldenrod background.
 
 # Six Iterations of Morton Fractal
 <img width="800" height="800" alt="output-onlinetools 59" src="https://github.com/user-attachments/assets/4d471585-0415-429e-ade1-6cb73cfb661e" />
@@ -205,11 +205,11 @@ In this image, we draw the original tsquare fractal after 6 iterations. At this 
 <img width="800" height="800" alt="output-onlinetools 65" src="https://github.com/user-attachments/assets/917950f2-57bf-4809-8515-82bc5cea1480" />
 
 ## Description 
-This example draws the comb type of Cantor fractal. This is done by activating the "Comb Mode" option. As a result, all intervals at all recursions are merged together. We remove the padding and generate 6 levels of the comb and it has a total of 32 teeth.
+This image draws the comb type of Cantor fractal. This is done by activating the "Comb Mode" option. As a result, all intervals at all recursions are merged together. We remove the padding and generate 6 levels of the comb and it has a total of 32 teeth.
 
 # A Growing Cantor Fractal
 <img width="800" height="400" alt="output-onlinetools 67" src="https://github.com/user-attachments/assets/1a56c8a0-916f-4acf-9029-9d9fdc93387c" />
 <img width="800" height="400" alt="output-onlinetools 68" src="https://github.com/user-attachments/assets/bf394a33-e63e-4237-ae03-b669df079d2e" />
 
 ## Description 
-In this example, we generate 6 increasing levels of the symmetric Cantor set. At the first recursion level, the length of an interval length is 3⁽¹⁻⁶⁾ = 3⁻⁵ = 1/3⁵ = 1/243, at the second level, it's 3⁻⁴ = 1/81, at the third, it's 3⁻³ = 1/27, at the fourth, it's 3⁻² = 1/9, at the fifth, it’s 3⁻¹ = 1/3, and at the sixth, it's the entire line of length 1. We use a canary color canvas, 2000x1000 pixels in size with 15-pixel padding. We draw intervals as blocks with a black 5-pixel thick contour and fill them with a deep-sea-green color. Also generated in green colors.
+In this image, we generate 6 increasing levels of the symmetric Cantor set. At the first recursion level, the length of an interval length is 3⁽¹⁻⁶⁾ = 3⁻⁵ = 1/3⁵ = 1/243, at the second level, it's 3⁻⁴ = 1/81, at the third, it's 3⁻³ = 1/27, at the fourth, it's 3⁻² = 1/9, at the fifth, it’s 3⁻¹ = 1/3, and at the sixth, it's the entire line of length 1. We use a canary color canvas, 2000x1000 pixels in size with 15-pixel padding. We draw intervals as blocks with a black 5-pixel thick contour and fill them with a deep-sea-green color. Also generated in green colors.
