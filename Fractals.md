@@ -163,34 +163,40 @@ In this image, we generate a multi-colored Sierpinski fractal at its 8th iterati
 <img width="800" height="800" alt="output-onlinetools 58" src="https://github.com/user-attachments/assets/7cba0e27-29d1-444e-959f-3dc8e0788ebf" />
 
 ## Description
-This example displays the fifth stage of Peano-Gosper fractal. Stage five means that it has been iterated five times. This example uses a square canvas with a size of 2000 by 2000 pixels and padding of 10 pixels. It draws a bisque snake line with a thickness of 7 pixels on a dark goldenrod background.
+This image displays the fifth stage of Peano-Gosper fractal. Stage five means that it has been iterated five times. This example uses a square canvas with a size of 2000 by 2000 pixels and padding of 10 pixels. It draws a bisque snake line with a thickness of 7 pixels on a dark goldenrod background.
 
 # Six Iterations of Morton Fractal
 <img width="800" height="800" alt="output-onlinetools 59" src="https://github.com/user-attachments/assets/4d471585-0415-429e-ade1-6cb73cfb661e" />
 
 ## Description 
-In this example, we create a 6th-order z-order curve on a square canvas of 2000x2000 pixels. To do this, we use a 4-pixel pen and draw a pink line on a crimson background.
+In this image, we create a 6th-order z-order curve on a square canvas of 2000x2000 pixels. To do this, we use a 4-pixel pen and draw a pink line on a crimson background.
 
 # Stage 6 Koch Fractal
 <img width="800" height="800" alt="output-onlinetools 60" src="https://github.com/user-attachments/assets/87e0fe77-94df-4578-8d5a-70eb4c2a0da8" />
 
 ## Description 
-This example creates an order five Koch fractal with 3072 curve segments it in. The formula used to calculate it is N₅ = 3×4⁶⁻¹ = 3×4⁵ = 3072. It uses two beautiful colors to illustrate it – violet for the area outside of the fractal and purple for the area inside.
+This image creates an order five Koch fractal with 3072 curve segments it in. The formula used to calculate it is N₅ = 3×4⁶⁻¹ = 3×4⁵ = 3072. It uses two beautiful colors to illustrate it – violet for the area outside of the fractal and purple for the area inside.
 
 # Seven Iterations of Moore Fractal
 <img width="800" height="800" alt="output-onlinetools 61" src="https://github.com/user-attachments/assets/08c93406-0eae-477f-bc55-903b1be730ec" />
 
 ## Description 
-This example generates the Moore curve with seven iteration step. The fractal curve is drawn on a dodger blue-colored canvas with dimensions of 2000x2000 pixels. The curve itself is 6px thick and in white color.
+This image generates the Moore curve with seven iteration step. The fractal curve is drawn on a dodger blue-colored canvas with dimensions of 2000x2000 pixels. The curve itself is 6px thick and in white color.
 
 # Dragon Triangles in Three Red Colors
 <img width="800" height="800" alt="output-onlinetools 62" src="https://github.com/user-attachments/assets/717e9cbd-bace-4aa7-8ec7-8c10a1106eee" />
 
 ## Description
-In this example, we create a eigth-order dragon triangle fractal with three red-based colors. We use a dark red color for the background, indian red color for the triangle line, and red color for filling the triangle. With only eight iterations, you can already start seeing even more dragon heads emerging.
+In this image, we create a eigth-order dragon triangle fractal with three red-based colors. We use a dark red color for the background, indian red color for the triangle line, and red color for filling the triangle. With only eight iterations, you can already start seeing even more dragon heads emerging.
 
 # Orange Multicolored Triflake Fractal
 <img width="800" height="800" alt="output-onlinetools 63" src="https://github.com/user-attachments/assets/d8fcc6a4-076d-488a-b806-11d8f7f7eeb9" />
 
 ## Description 
-In this example, we generate a multi-colored sixth-order Koch triflake. We use all orange colors in the palette for it – a orange-red color for the background, a dark orange color for the Koch star that's formed inside, coral for the triflake islands, and an orange color for the line. We draw this fractal on a 2000 by 2000 pixels canvas with an 8-pixel padding and 6-pixel line width.
+In this image, we generate a multi-colored sixth-order Koch triflake. We use all orange colors in the palette for it – a orange-red color for the background, a dark orange color for the Koch star that's formed inside, coral for the triflake islands, and an orange color for the line. We draw this fractal on a 2000 by 2000 pixels canvas with an 8-pixel padding and 6-pixel line width.
+
+# Classic Tsquare Fractal
+<img width="800" height="800" alt="output-onlinetools 64" src="https://github.com/user-attachments/assets/6ba80688-e086-4af5-9bfc-c1cca4f06223" />
+
+## Description 
+In this image, we draw the original tsquare fractal after 6 iterations. At this stage, this fractal consists of 6 sets of overlapping squares of different sizes. The first set is a single unit-length square, the second set is four half-unit-length squares, the third is twelve quarter-unit-length squares, etc. We paint this fractal in three colors – white for the background, black for square edges, and yellow for square fill.
