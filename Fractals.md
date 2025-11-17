@@ -182,3 +182,9 @@ This example creates an order five Koch fractal with 3072 curve segments it in. 
 
 ## Description 
 This example generates the Moore curve with seven iteration step. The fractal curve is drawn on a dodger blue-colored canvas with dimensions of 2000x2000 pixels. The curve itself is 6px thick and in white color.
+
+# Dragon Triangles in Three Red Colors
+<img width="800" height="800" alt="output-onlinetools 62" src="https://github.com/user-attachments/assets/717e9cbd-bace-4aa7-8ec7-8c10a1106eee" />
+
+## Description
+In this example, we create a eigth-order dragon triangle fractal with three red-based colors. We use a dark red color for the background, indian red color for the triangle line, and red color for filling the triangle. With only eight iterations, you can already start seeing even more dragon heads emerging.
