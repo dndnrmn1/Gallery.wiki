@@ -203,3 +203,6 @@ In this image, we draw the original tsquare fractal after 6 iterations. At this 
 
 # Symmetric Cantor Comb
 <img width="800" height="800" alt="output-onlinetools 65" src="https://github.com/user-attachments/assets/917950f2-57bf-4809-8515-82bc5cea1480" />
+
+## Description 
+This example draws the comb type of Cantor fractal. This is done by activating the "Comb Mode" option. As a result, all intervals at all recursions are merged together. We remove the padding and generate 6 levels of the comb and it has a total of 32 teeth.
