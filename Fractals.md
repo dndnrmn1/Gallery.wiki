@@ -56,6 +56,17 @@ This image uses the double spike generator on an octagon base. As one of the spi
 
 In this image, we iterate the glacial fractal from a hexagon and a bent spike. As the spike is pointing outwards the glacial ice also expands outwards. We run 5 iterations of the algorithm and draw this fractal on a gold color background with the size of 2000px by 2000px and also a navy blue stroke 6 pixels in width.
 
+# Sea Green Pentadendrite Fractal (starfish version available) 
+<img width="800" height="800" alt="output-onlinetools 71" src="https://github.com/user-attachments/assets/171ccb06-2495-4222-8431-53632a970dfa" />
+
+<img width="800" height="800" alt="output-onlinetools 72" src="https://github.com/user-attachments/assets/2b78022c-2b2b-4a75-a602-eb6cd6e0b24c" />
+
+## Description in the first image
+In this image, we generate the McWorter's pentadentrite fractal, which is created from five touching dendrites pointing outside the pentagon. We set the rotation of the fractal to counterclockwise and generate the sixth iteration step on a sea green color canvas of 2000 by 2000 pixels.
+
+## Description in the second image
+This image applies the "Starfish Mode" to the pentadentrite fractal. In this case, all five dendrites point inside the pentagon and as a result, we get a fractal that is very similar to a starfish! We draw a 6th order curve on a sea green color canvas, using a light sea green line and dark sea green color fill.
+
 # Starfish Octadendrite (Similar to a Meridiastra calcar)
 <img width="800" height="800" alt="output-onlinetools 38" src="https://github.com/user-attachments/assets/5c6a366e-a645-474c-b3a4-2ab5319d7aee" />
 
