@@ -6,7 +6,8 @@
 ***
 
 # Total of images today
-<img width="600" height="387" alt="CHART-17-Nov-2025-7-48" src="https://github.com/user-attachments/assets/2fe66336-f0b5-4a15-9775-8523065a6aca" />
+<img width="600" height="387" alt="CHART-18-Nov-2025-3-24" src="https://github.com/user-attachments/assets/b77a9fb8-054a-4077-a6c2-12a9a9c0ba06" />
+
 
 [Update](https://freetools.textmagic.com/chart-maker?s=691b0b96ce7b4)
 
