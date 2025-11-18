@@ -47,7 +47,7 @@ In this image, we generate a multiflake fractal with a regular nonagon in the ba
 
 ### Descriptions for all images
 
-In this example, we select five pentagons as the base figure for the Sierpinski pentaflake and six the the hexaflake. This fractal type starts with 1 pentagon / hexagon at the 1st iteration step, at the second iteration step there are 5 pentagons / 6 hexagons, There are 5^(n-1) pentagons / 6^(n-1) hexagons. We display the fifth iteration step, which has 625 pentagons / 1296 hexagons all connected vertex-to-vertex. We paint them in goldenrod color, add a dark goldenrod 4px border around them, and fill the background with a white color.
+In this example, we select five pentagons as the base figure for the Sierpinski pentaflake and six the the hexaflake. This fractal type starts with 1 pentagon / hexagon at the 1st iteration step, at the second iteration step there are 5 pentagons / 6 hexagons, There are 5^(n-1) pentagons / 6^(n-1) hexagons. We display the fifth iteration step, which has 625 pentagons / 1296 hexagons all connected vertex-to-vertex, but there will be more if the options are selected. We paint them in goldenrod color, add a dark goldenrod 4px border around them, and fill the background with a white color.
 
 # Anti-decagon Arctic Fractal
 <img width="800" height="800" alt="output-onlinetools 26" src="https://github.com/user-attachments/assets/2292e7e7-1e34-4e76-b6fb-23290c5db1d4" />
