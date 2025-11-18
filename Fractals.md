@@ -29,6 +29,8 @@ In this image, we generate a icosagon fractal (the base is a twenty-sided polygo
 # Sierpinski Nonagon
 <img width="800" height="800" alt="output-onlinetools 31" src="https://github.com/user-attachments/assets/be0c61e9-472b-40f1-af8c-4a6ef366bda6" />
 
+# Golden Pentaflake and Hexaflake in all Variants
+
 ## Description 
 In this image, we generate a multiflake fractal with a regular nonagon in the base (nona means nine). We evolve it for 4 iterations and get a nonagon fractal with 9^(4 - 1) = 729 nonagons. We use a givry color canvas of 2000x2000 pixels, a black line for the borders of nonagons and a green color for nonagon fill. A nonagon multiflake is also called a Sierpinski Nonagon, According to the [Fractal Arts Wiki from Fandom](https://fractal.fandom.com/wiki/Sierpinski_Polyflakes?file=Sierpinski_Enneagon_%28Nonagon%29.png).
 
