@@ -33,6 +33,16 @@ In this image, we generate a icosagon fractal (the base is a twenty-sided polygo
 In this image, we generate a multiflake fractal with a regular nonagon in the base (nona means nine). We evolve it for 4 iterations and get a nonagon fractal with 9^(4 - 1) = 729 nonagons. We use a givry color canvas of 2000x2000 pixels, a black line for the borders of nonagons and a green color for nonagon fill. A nonagon multiflake is also called a Sierpinski Nonagon, According to the [Fractal Arts Wiki from Fandom](https://fractal.fandom.com/wiki/Sierpinski_Polyflakes?file=Sierpinski_Enneagon_%28Nonagon%29.png).
 
 # Golden Pentaflake and Hexaflake in all Variants
+<img width="800" height="800" alt="output-onlinetools 79" src="https://github.com/user-attachments/assets/d2c6db96-f7cf-423f-a976-f388cb167331" />
+<img width="800" height="800" alt="output-onlinetools 75" src="https://github.com/user-attachments/assets/eb020515-1014-4477-b575-1cb53d349410" />
+<img width="800" height="800" alt="output-onlinetools 74" src="https://github.com/user-attachments/assets/6c698c91-c04a-4cd0-bda6-d34d3a540360" />
+<img width="800" height="800" alt="output-onlinetools 77" src="https://github.com/user-attachments/assets/91aa8fc7-b5bf-45b8-b142-49816d5c8628" />
+<img width="800" height="800" alt="output-onlinetools 78" src="https://github.com/user-attachments/assets/9abfb510-7590-4edc-ba34-fe2ea5bad6a5" />
+<img width="800" height="800" alt="output-onlinetools 76" src="https://github.com/user-attachments/assets/4c4e9ee4-ba54-44eb-8a8e-fc25793f14ca" />
+
+## Descriptions for all images
+
+In this example, we select five pentagons as the base figure for the Sierpinski pentaflake and six the the hexaflake. This fractal type starts with 1 pentagon / hexagon at the 1st iteration step, at the second iteration step there are 5 pentagons / 6 hexagons, There are 5^(n-1) pentagons / 6^(n-1) hexagons. We display the fifth iteration step, which has 625 pentagons / 1296 hexagons all connected vertex-to-vertex. We paint them in goldenrod color, add a dark goldenrod 4px border around them, and fill the background with a white color.
 
 # Anti-decagon Arctic Fractal
 <img width="800" height="800" alt="output-onlinetools 26" src="https://github.com/user-attachments/assets/2292e7e7-1e34-4e76-b6fb-23290c5db1d4" />
