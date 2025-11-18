@@ -225,7 +225,7 @@ In this image, we create a 6th-order z-order curve on a square canvas of 2000x20
 <img width="800" height="250" alt="output-onlinetools 81" src="https://github.com/user-attachments/assets/a3ee3b4f-f8c2-45bf-a1ea-6e1b07462ea4" />
 
 ## Description 
-This image creates an order five Koch fractal with 3072 curve segments it in. The formula used to calculate it is N₅ = 3×4⁶⁻¹ = 3×4⁵ = 3072. It uses two beautiful colors to illustrate it – violet for the area outside of the fractal and purple for the area inside. There is a antisnowflake and a stroke variation, the stroke count of this is is = 4⁶⁻¹ = 4⁵ = 512 strokes.
+This image creates an order five Koch fractal with 3072 curve segments it in. The formula used to calculate it is N₅ = 3×4⁶⁻¹ = 3×4⁵ = 3072. It uses two beautiful colors to illustrate it – violet for the area outside of the fractal and purple for the area inside. There is a antisnowflake and a stroke variation, but a different purple color, the stroke count of this is is = 4⁶⁻¹ = 4⁵ = 512 strokes.
 
 # Seven Iterations of Moore Fractal
 <img width="800" height="800" alt="output-onlinetools 61" src="https://github.com/user-attachments/assets/08c93406-0eae-477f-bc55-903b1be730ec" />
