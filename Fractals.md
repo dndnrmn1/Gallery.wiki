@@ -74,6 +74,12 @@ This image applies the "Starfish Mode" to the pentadentrite fractal. In this cas
 
 This image applies the "Starfish Mode" to the octadentrite fractal. In this case, all eight dendrites point inside the octagon and as a result, we get a fractal that is a 50/50 match to a starfish and also similar to a Meridiastra calcar! We draw a 5th order curve on a light pink canvas, using a light pink line and pink color fill.
 
+# Levy Dragon
+<img width="800" height="300" alt="output-onlinetools 73" src="https://github.com/user-attachments/assets/b73afce8-a4e0-48c6-93ee-29d01d8beab0" />
+
+## Description 
+In this image, we generate the regular Levy fractal (also known as Levy dragon) at its 18th iteration step. We draw the curve with a 2-pixel line on a rectangular canvas of size 2000 by 1200, with 15-pixel padding.
+
 # Levy Tapestry on the Inside
 <img width="800" height="800" alt="output-onlinetools 39" src="https://github.com/user-attachments/assets/077303dd-e4dd-4091-a922-07685013956f" />
 
