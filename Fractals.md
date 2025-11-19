@@ -9,7 +9,7 @@
 > In some old or new devices and computers, and in a old or current version in a browser, some images may not load depends on your signal, also the same devices might crash the browser.
 
 > [!TIP]
-> Go to [Online Fractal Tools](https://onlinetools.com/fractal) to make your own one, or you can copy one of the descriptions below, but you may get a [premium subscription](https://onlinetools.com/pricing) to make unlimited fractal images.
+> Go to [Online Fractal Tools](https://onlinetools.com/fractal), or in more ways [Online Math Tools](https://onlinetools.com/math) to make your own one, or you can copy one of the descriptions below, but you may get a [premium subscription](https://onlinetools.com/pricing) to make unlimited fractal images.
 
 > [!NOTE]
 > All variations of T-square and Cantor dust fractals, 3 McWorter Dendrite fractal types, and the stripe variation of the Cantor fractal are been made by any user, but it is a bit hard to calculate this with the exception of Dendrite fractals. Go make one above.
