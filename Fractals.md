@@ -55,7 +55,7 @@ In this image, we generate a multiflake fractal with a regular nonagon in the ba
 
 ### Descriptions for all images
 
-In this example, we select five pentagons as the base figure for the Sierpinski pentaflake and six the the hexaflake. This fractal type starts with 1 pentagon / hexagon at the 1st iteration step, at the second iteration step there are 5 pentagons / 6 hexagons, There are 5^(n-1) pentagons / 6^(n-1) hexagons. We display the fifth iteration step, which has 625 pentagons / 1296 hexagons all connected vertex-to-vertex, but there will be more if the options are selected. We paint them in goldenrod color, add a dark goldenrod 4px border around them, and fill the background with a white color.
+In this image, we select five pentagons as the base figure for the Sierpinski pentaflake and six the the hexaflake. This fractal type starts with 1 pentagon / hexagon at the 1st iteration step, at the second iteration step there are 5 pentagons / 6 hexagons, There are 5^(n-1) pentagons / 6^(n-1) hexagons. We display the fifth iteration step, which has 625 pentagons / 1296 hexagons all connected vertex-to-vertex, but there will be more if the options are selected. We paint them in goldenrod color, add a dark goldenrod 4px border around them, and fill the background with a white color.
 
 ## Anti-decagon Arctic Fractal
 <img width="800" height="800" alt="output-onlinetools 26" src="https://github.com/user-attachments/assets/2292e7e7-1e34-4e76-b6fb-23290c5db1d4" />
@@ -315,4 +315,4 @@ In this image, the terdragon is generated for 10 iterations and it uses four dif
 <img width="800" height="800" alt="output-onlinetools 93" src="https://github.com/user-attachments/assets/663f97e8-c49a-44d5-bcb4-f88a9e8d3bd6" />
 
 ### Description
-This example draws four green toned dragons in medium spring green, dark green, medium aquamarine, chartreuse on a honeydew square canvas of size 2000 by 2000 pixels. We use 12 iterations, and because we use a thin, 3-pixel drawing line, dragon drawing paths are clearly visible as they consist of line segments.
+This image draws four green toned dragons in medium spring green, dark green, medium aquamarine, chartreuse on a honeydew square canvas of size 2000 by 2000 pixels. We use 12 iterations, and because we use a thin, 3-pixel drawing line, dragon drawing paths are clearly visible as they consist of line segments.
