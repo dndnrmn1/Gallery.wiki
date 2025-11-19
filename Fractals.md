@@ -305,6 +305,12 @@ This image draws the comb type of Cantor fractal. This is done by activating the
 In this image, we generate 6 increasing levels of the symmetric Cantor set. At the first recursion level, the length of an interval length is 3⁽¹⁻⁶⁾ = 3⁻⁵ = 1/3⁵ = 1/243, at the second level, it's 3⁻⁴ = 1/81, at the third, it's 3⁻³ = 1/27, at the fourth, it's 3⁻² = 1/9, at the fifth, it’s 3⁻¹ = 1/3, and at the sixth, it's the entire line of length 1. We use a canary color canvas, 2000x1000 pixels in size with 15-pixel padding. We draw intervals as blocks with a black 5-pixel thick contour and fill them with a deep-sea-green color. Also generated in green colors. The green colors used in the second image is that we use a green color canvas, 2000x1000 pixels in size with 15-pixel padding. We draw intervals as blocks with a dark green 5-pixel thick contour and fill them with light green color.
 
 # Made with Online Math Tools
+## A Supercalifragilisticexpialidocious dragon fractal (Popular and used in many different things)
+<img width="800" height="500" alt="output-onlinetools 96" src="https://github.com/user-attachments/assets/9fd003d2-9ee9-4949-8448-4b23643ef158" />
+
+### Description
+This image draws a detailed 18-generations popular powder blue Harter-Heighway dragon curve on a huge popular blue 2000x1500 canvas. Supercalifragilisticexpialidocious!
+
 ## A Terdragon made with Blue tones
 <img width="800" height="500" alt="output-onlinetools 92" src="https://github.com/user-attachments/assets/47a6e1f4-76cf-413f-89ea-b67648a6ebc9" />
 
