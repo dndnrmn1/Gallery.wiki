@@ -9,7 +9,7 @@
 > In some old or new devices and computers, and in a old or current version in a browser, some images may not load depends on your signal.
 
 > [!TIP]
-> Go to [Online Fractal Tools](https://onlinetools.com/fractal) to make your own one, or you can copy one of the descriptions below, but you may to get a [premium subscription](https://onlinetools.com/pricing) to make unlisted fractal images.
+> Go to [Online Fractal Tools](https://onlinetools.com/fractal) to make your own one, or you can copy one of the descriptions below, but you may to get a [premium subscription](https://onlinetools.com/pricing) to make unlimited fractal images.
 
 # Total of images today
 <img width="600" height="387" alt="CHART-18-Nov-2025-3-58" src="https://github.com/user-attachments/assets/ac76884a-fb57-42fe-8169-229bde7a8436" />
