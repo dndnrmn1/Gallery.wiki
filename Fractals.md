@@ -43,7 +43,7 @@ In this image, we generate a multiflake fractal with a regular nonagon in the ba
 <img width="800" height="800" alt="output-onlinetools 79" src="https://github.com/user-attachments/assets/d2c6db96-f7cf-423f-a976-f388cb167331" />
 <img width="800" height="800" alt="output-onlinetools 76" src="https://github.com/user-attachments/assets/4c4e9ee4-ba54-44eb-8a8e-fc25793f14ca" />
 
-### Descriptions for all images
+## Descriptions for all images
 
 In this example, we select five pentagons as the base figure for the Sierpinski pentaflake and six the the hexaflake. This fractal type starts with 1 pentagon / hexagon at the 1st iteration step, at the second iteration step there are 5 pentagons / 6 hexagons, There are 5^(n-1) pentagons / 6^(n-1) hexagons. We display the fifth iteration step, which has 625 pentagons / 1296 hexagons all connected vertex-to-vertex, but there will be more if the options are selected. We paint them in goldenrod color, add a dark goldenrod 4px border around them, and fill the background with a white color.
 
@@ -71,6 +71,21 @@ This image uses the double spike generator on an octagon base. As one of the spi
 ## Description
 
 In this image, we iterate the glacial fractal from a hexagon and a bent spike. As the spike is pointing outwards the glacial ice also expands outwards. We run 5 iterations of the algorithm and draw this fractal on a gold color background with the size of 2000px by 2000px and also a navy blue stroke 6 pixels in width.
+
+# Heptagon Frosty Fractal in all Variants
+## Single / Double Spike Form
+<img width="800" height="800" alt="output-onlinetools 82" src="https://github.com/user-attachments/assets/4a89fea6-fd06-4a69-858b-d8caa63bb5c2" />
+<img width="800" height="800" alt="output-onlinetools 83" src="https://github.com/user-attachments/assets/f481d696-4fa1-4618-a760-b567c7f5753e" />
+
+## Long Single Spike Form
+<img width="800" height="800" alt="output-onlinetools 84" src="https://github.com/user-attachments/assets/0bcab975-b55c-473c-8a8d-d2322450a39e" />
+
+## Bent Single / Double Spike Form
+<img width="800" height="800" alt="output-onlinetools 85" src="https://github.com/user-attachments/assets/3b79887d-9de7-418f-a1bb-a2c92bf91084" />
+<img width="800" height="800" alt="output-onlinetools 86" src="https://github.com/user-attachments/assets/acf4466b-85f5-4263-98c9-2e0df9032008" />
+
+## Descriptions for all images
+In the images, we generate the single spike form fractal based on an heptagon. We set all modes to true in separate images and as a result, we get all variations of a heptagon frosty fractal. We make 7 / 6 recursive motif replacements on a sea green 2000x2000 pixels canvas, with a pale green line width of 5 pixels and a padding of 10 pixels.
 
 # Sea Green Pentadendrite Fractal (starfish version available) 
 <img width="800" height="800" alt="output-onlinetools 71" src="https://github.com/user-attachments/assets/171ccb06-2495-4222-8431-53632a970dfa" />
