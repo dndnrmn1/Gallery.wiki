@@ -222,6 +222,11 @@ In this image, we set the left bending angle equal to 45 degrees, and the right 
 ## Description
 This image gives a very high detailed view of twin Heighway fractal. By setting the recursion level to 18 iterations, we can see how this fractal is made of individual line segments that form a mesh of interconnected rectangles. We've chosen 2 green shade colors and purple for the drawing to make it maximally attractive. It uses a sea green color for the first dragon, purple color for the second dragon, and light sea green color for the background. It sets the line segment width to 3 pixels and canvas space to 7000x5000 pixels. There is a direct link to edit online, the link is [here](https://onlinetools.com/fractal/draw-twin-heighway-fractal?iterations=18&width=7000&height=5000&line-width=3&background-color=Lightseagreen&dragon-1-color=Seagreen&dragon-2-color=purple&padding=10&direction=up).
 
+## + additional dragons
+<img width="800" height="800" alt="output-onlinetools 91" src="https://github.com/user-attachments/assets/8de51d82-aaab-4c00-835b-e88f5dde0df8" />
+
+### Description
+This fractal image has been made with Online Math Tools, the same as the image below, but there is 2 mixed dragon colors.
 ## Only the second dragon
 <img width="800" height="400" alt="output-onlinetools 66" src="https://github.com/user-attachments/assets/4d35f49a-3642-4a59-aa4e-598f45687a08" />
 
