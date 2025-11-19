@@ -316,3 +316,10 @@ In this image, the terdragon is generated for 10 iterations and it uses four dif
 
 ### Description
 This image draws four green toned dragons in medium spring green, dark green, medium aquamarine, chartreuse on a honeydew square canvas of size 2000 by 2000 pixels. We use 12 iterations, and because we use a thin, 3-pixel drawing line, dragon drawing paths are clearly visible as they consist of line segments.
+
+## A Hexadragon in Brown Tones from Dark to Light (both versions available)
+<img width="800" height="800" alt="output-onlinetools 94" src="https://github.com/user-attachments/assets/f843ec44-22db-41e8-9b57-350ef7e2e466" />
+<img width="800" height="800" alt="output-onlinetools 95" src="https://github.com/user-attachments/assets/1ef1adcb-689f-44f8-a772-350da5e60c60" />
+
+### Descriptions for both images
+This example draws a hexdragon curve in six shades of brown, moving from dark brown to light brown color. All tetradragons start in one central point and we add 10 extra pixels around their tails so that they don't touch the frame of the fractal. We use 9 recursive iterations to generate the fractal and draw it on a 2000x2000 maroon background.
