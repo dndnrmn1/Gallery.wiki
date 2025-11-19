@@ -88,7 +88,7 @@ In this image, we iterate the glacial fractal from a hexagon and a bent spike. A
 <img width="800" height="800" alt="output-onlinetools 86" src="https://github.com/user-attachments/assets/acf4466b-85f5-4263-98c9-2e0df9032008" />
 
 ## Descriptions for all images
-In the images, we generate the single spike form fractal based on an heptagon. We set all modes to true in separate images and as a result, we get all variations of a heptagon frosty fractal. We make 7 / 6 recursive motif replacements on a sea green 2000x2000 pixels canvas, with a pale green line width of 5 pixels and a padding of 10 pixels.
+In the images, we generate all forms of frosty fractal based on an heptagon. We set all modes to true in separate images and as a result, we get all variations of a heptagon frosty fractal. We make 7 / 6 recursive motif replacements on a sea green 2000x2000 pixels canvas, with a pale green line width of 5 pixels and a padding of 10 pixels.
 
 # Sea Green Pentadendrite Fractal (starfish version available) 
 <img width="800" height="800" alt="output-onlinetools 71" src="https://github.com/user-attachments/assets/171ccb06-2495-4222-8431-53632a970dfa" />
