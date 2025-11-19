@@ -6,7 +6,7 @@
 ***
 
 > [!WARNING]
-> In some old or new devices and computers, and in a old or current version in a browser, some images may not load depends on your signal.
+> In some old or new devices and computers, and in a old or current version in a browser, some images may not load depends on your signal, also the same devices might crash the browser.
 
 > [!TIP]
 > Go to [Online Fractal Tools](https://onlinetools.com/fractal) to make your own one, or you can copy one of the descriptions below, but you may get a [premium subscription](https://onlinetools.com/pricing) to make unlimited fractal images.
