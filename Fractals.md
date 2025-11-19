@@ -310,3 +310,9 @@ In this image, we generate 6 increasing levels of the symmetric Cantor set. At t
 
 ### Description
 In this image, the terdragon is generated for 10 iterations and it uses four different colors – cornflower blue, powder blue and steel blue for dragons, and deep sky blue for the background. As there are 10 iterations, the fractal gets a bit good that as all lines get drawn a bit close together. We also set the padding to zero and dragon line width of 2px.
+
+## A Quaddragon made with Green Tones
+<img width="800" height="800" alt="output-onlinetools 93" src="https://github.com/user-attachments/assets/663f97e8-c49a-44d5-bcb4-f88a9e8d3bd6" />
+
+### Description
+This example draws four green toned dragons in medium spring green, dark green, medium aquamarine, chartreuse on a honeydew square canvas of size 2000 by 2000 pixels. We use 12 iterations, and because we use a thin, 3-pixel drawing line, dragon drawing paths are clearly visible as they consist of line segments.
