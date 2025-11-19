@@ -114,6 +114,16 @@ This image applies the "Starfish Mode" to the pentadentrite fractal. In this cas
 
 This image applies the "Starfish Mode" to the octadentrite fractal. In this case, all eight dendrites point inside the octagon and as a result, we get a fractal that is a 50/50 match to a starfish and also similar to a Meridiastra calcar! We draw a 5th order curve on a light pink canvas, using a light pink line and pink color fill.
 
+# All Levy fractal types in blue color
+<img width="800" height="400" alt="output-onlinetools 87" src="https://github.com/user-attachments/assets/1706241b-eafe-4687-9c65-21235bfd4895" />
+<img width="800" height="800" alt="output-onlinetools 88" src="https://github.com/user-attachments/assets/fbc8aea8-e26e-41bb-8447-1d7922e5b532" />
+<img width="800" height="800" alt="output-onlinetools 89" src="https://github.com/user-attachments/assets/5198e9c6-1398-4f97-aafe-ffee31bddbfa" />
+<img width="800" height="400" alt="output-onlinetools 90" src="https://github.com/user-attachments/assets/c79e6921-2a29-4f9d-a25c-ede72ddfa4f1" />
+
+## Descriptions for all images
+
+In the images, we have selected all the fractal types and generate 15 / 14 stages for it. As you can see, the curves for this type overlap, which is rare in fractals. We use a 2000- by 2000/1000-pixel space, filled with blue color. For the Levy tapestry, we use a light blue color line with a thickness of 3 pixels.
+
 # Levy Dragon
 <img width="800" height="400" alt="output-onlinetools 73" src="https://github.com/user-attachments/assets/b73afce8-a4e0-48c6-93ee-29d01d8beab0" />
 
