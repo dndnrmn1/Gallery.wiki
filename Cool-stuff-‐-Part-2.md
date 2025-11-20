@@ -1011,3 +1011,26 @@ In this example we run primality test on the one thousand positive integers and 
 1000 is not a prime
 
 ```
+
+# A Thousand Integers
+In this example we load the first thousand integers for testing and return a list of only those that are Fibonacci numbers. There are only 16 Fibonacci numbers between 1 and 1000.
+
+```
+0
+1
+2
+3
+5
+8
+13
+21
+34
+55
+89
+144
+233
+377
+610
+987
+
+```
