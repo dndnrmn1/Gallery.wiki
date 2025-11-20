@@ -225,7 +225,7 @@ This cool thing calculates all divisors of a number, including trivial divisors.
 In this example we run primality test on the one thousand positive integers and display all the results. There are one hundred sixty-eight primes and eight hundred thirty-one composite numbers.
 
 ```
-Incomplete, try this: 1
+Incomplete, try this or in the next part: 1
 2
 3
 4
