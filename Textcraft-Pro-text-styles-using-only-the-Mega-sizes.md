@@ -5,3 +5,6 @@
 5. Minecraft ALB series by Dndnrmn10 and just4one 
 6. Mega Text [Going Down](https://textcraft.net/style/Dndnrmn10/mega-text-going-down) and [Going Up](https://textcraft.net/style/Dndnrmn10/mega-text-going-up) by Dndnrmn10
 7. [Kooti Space 2048 by charbleseif](https://textcraft.net/style/charbelseif/kooti-space-2048) - Lines 1 and 2 only
+8. [Trolls (2017) by londonlucy](https://textcraft.net/style/londonlucy/trolls--2017-)
+9. [TrollsBlue by londonlucy](https://textcraft.net/style/londonlucy/trollsblue)
+10. [Trolls by londonlucy](https://textcraft.net/style/londonlucy/trolls)
