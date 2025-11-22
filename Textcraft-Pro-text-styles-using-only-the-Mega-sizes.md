@@ -11,4 +11,13 @@
 11. [3000-01 by Dimagio](https://textcraft.net/style/Dimagio/3000-01) - Lines 1 and 3 only
 12. [3000 by Dimagio](https://textcraft.net/style/Dimagio/3000) - Line 3 only
 13. [Minecraft style by Dimagio](https://textcraft.net/style/Dimagio/minecraft-style)
-13. [minecfraft style by Dimagio](https://textcraft.net/style/Dimagio/minecfraft-style)
+14. [minecfraft style by Dimagio](https://textcraft.net/style/Dimagio/minecfraft-style)
+15. [1W3 by Neomancer](https://textcraft.net/style/Neomancer/1w3) - Line 1 only
+16. [Angry by Neomancer](https://textcraft.net/style/Neomancer/angry)
+17. [Hoozrts by Neomancer](https://textcraft.net/style/Neomancer/hoozrts)
+18. [notturna 2019 3 by gioask](https://textcraft.net/style/gioask/notturna-2019-3)
+19. [notturna 2019 2 by gioask](https://textcraft.net/style/gioask/notturna-2019-2)
+20. [prova by gioask](https://textcraft.net/style/gioask/prova)
+21. [22 by Sauramel](https://textcraft.net/style/Sauramel/22)
+22. [mystyle by Sauramel](https://textcraft.net/style/Sauramel/mystyle)
+23. Hires style series by Dndnrmn10
