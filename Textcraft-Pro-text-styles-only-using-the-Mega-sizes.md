@@ -1,5 +1,10 @@
 > [!NOTE]
 > Note that all the styles listed when viewed by a free user might see that the text size will change to Extra
+# List
+
+Those listed text styles use new, hi-res textures where available.
+The styles listed used more detailed versions of the normal textures (excluding solid colours).
+Some text styles listed used Minecraft style textures are scaled up to preserve the pixel-art effect.
 
 1. [Mega Win by Miikapekka](https://textcraft.net/style/miikapekka/mega-win)
 2. [Big Win by Miikapekka](https://textcraft.net/style/miikapekka/big-win)
