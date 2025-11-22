@@ -24,3 +24,8 @@
 21. [22 by Sauramel](https://textcraft.net/style/Sauramel/22)
 22. [mystyle by Sauramel](https://textcraft.net/style/Sauramel/mystyle)
 23. Hires style series by Dndnrmn10
+24. [p1 by divine321](https://textcraft.net/style/divine321/p1-)
+25. [P2 by divine321](https://textcraft.net/style/divine321/p2)
+26. [P3 by divine321](https://textcraft.net/style/divine321/p3)
+27. [P4 by divine321](https://textcraft.net/style/divine321/p4)
+28. [p5 by divine321](https://textcraft.net/style/divine321/p5)
