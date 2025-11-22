@@ -8,3 +8,7 @@
 8. [Trolls (2017) by londonlucy](https://textcraft.net/style/londonlucy/trolls--2017-)
 9. [TrollsBlue by londonlucy](https://textcraft.net/style/londonlucy/trollsblue)
 10. [Trolls by londonlucy](https://textcraft.net/style/londonlucy/trolls)
+11. [3000-01 by Dimagio](https://textcraft.net/style/Dimagio/3000-01) - Lines 1 and 3 only
+12. [3000 by Dimagio](https://textcraft.net/style/Dimagio/3000) - Line 3 only
+13. [Minecraft style by Dimagio](https://textcraft.net/style/Dimagio/minecraft-style)
+13. [minecfraft style by Dimagio](https://textcraft.net/style/Dimagio/minecfraft-style)
