@@ -1,3 +1,6 @@
+> [!NOTE]
+> Note that all the styles listed when viewed by a free user might see that the text size will change to Extra
+
 1. [Mega Win by Miikapekka](https://textcraft.net/style/miikapekka/mega-win)
 2. [Big Win by Miikapekka](https://textcraft.net/style/miikapekka/big-win)
 3. [Numbers Mega-3 17px Black outline Drop shadow off by Sunghyun](https://textcraft.net/style/Sunghyun/numbers-mega-3-17px-black-outline-drop-shadow-off)
