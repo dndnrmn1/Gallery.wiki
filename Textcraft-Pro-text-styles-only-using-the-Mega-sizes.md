@@ -1,5 +1,5 @@
 > [!NOTE]
-> Note that all the styles listed when viewed by a free user might see that the text size will change to Extra
+> Note that all the styles listed when viewed by a free user might see that the text size will change to Extra, Better for Textcraft Pro users.
 # List
 
 Those listed text styles use new, hi-res textures where available.
